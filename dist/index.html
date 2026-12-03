@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>West Wicklow Daily</title>
+<meta name="description" content="A free morning bulletin with the local news that matters to Blessington and West Wicklow, with a link to every source.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="West Wicklow Daily">
+<meta property="og:description" content="A free morning bulletin with the local news that matters to Blessington and West Wicklow, with a link to every source.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b6b73'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-weight='900' font-size='38' text-anchor='middle' fill='white'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+/* Layout idea: front page of a daily paper. Masthead, section bar, boxed top story with a wide image, a side column with a feature and two small cards, then a council row. */
+:root {
+  --paper: #ffffff;
+  --ink: #121212;
+  --muted: #5a5a5a;
+  --rule: #121212;
+  --hair: #d9d9d9;
+  --accent: #0b6b73;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-head: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-ui: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--font-head); font-size: 17px; line-height: 1.45; }
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.page { max-width: 1180px; margin: 0 auto; padding: 0 18px; }
+
+/* top utility row */
+.util { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 0 6px; font-family: var(--font-ui); font-size: 13px; }
+.util .free { background: var(--accent); color: #fff; padding: 7px 14px; border-radius: 3px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; font-size: 12px; }
+
+/* masthead */
+.mast { text-align: center; padding: 10px 0 14px; }
+.mast h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(40px, 9vw, 84px); line-height: 1; margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+.mast p { font-family: var(--font-ui); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 8px 0 0; }
+
+/* section bar */
+.sections { border-top: 1px solid var(--rule); border-bottom: 3px double var(--rule); display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 26px; padding: 10px 0; margin-bottom: 18px; font-family: var(--font-ui); font-size: 14px; font-weight: 600; }
+.sections a { padding: 2px 0; }
+
+/* front grid */
+.front { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 0; }
+.main-col { padding-right: 22px; border-right: 1px solid var(--hair); }
+.side-col { padding-left: 22px; display: grid; gap: 18px; align-content: start; }
+
+figure { margin: 0; }
+.ph { display: block; width: 100%; height: auto; background: #dfe6e8; }
+figcaption { font-family: var(--font-ui); font-size: 11px; color: var(--muted); text-align: right; margin-top: 4px; }
+
+.kicker { font-family: var(--font-ui); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 4px; }
+.mins { font-family: var(--font-ui); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 6px 0 0; }
+.dek { color: var(--muted); margin: 6px 0 0; }
+h2, h3, h4 { font-family: var(--font-head); font-weight: 700; margin: 0; text-wrap: balance; }
+
+/* boxed top story */
+.topbox { border: 1px solid var(--rule); padding: 14px 20px 18px; }
+.topbox .banner { text-align: center; font-family: var(--font-ui); font-size: 15px; margin: 0 0 16px; }
+.topbox .banner span { display: inline-block; padding-bottom: 6px; border-bottom: 1px solid var(--accent); }
+.topgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 20px; }
+.topgrid .texts h2 { font-size: 30px; line-height: 1.08; margin-bottom: 8px; }
+.topgrid .second { border-top: 1px solid var(--hair); margin-top: 14px; padding-top: 12px; }
+.topgrid .second h3 { font-size: 20px; line-height: 1.15; }
+.topbox .foot { border-top: 1px solid var(--rule); margin-top: 16px; padding-top: 10px; font-family: var(--font-ui); font-size: 13px; }
+
+/* story rows */
+.row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; padding: 18px 0; border-top: 1px solid var(--rule); margin-top: 20px; align-items: start; }
+.row h3 { font-size: 26px; line-height: 1.1; }
+
+.feature h3 { font-size: 26px; line-height: 1.1; margin-top: 10px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; border-top: 1px solid var(--hair); padding-top: 16px; }
+.pair h4 { font-size: 17px; line-height: 1.2; margin-top: 8px; }
+.pair .mins { margin-top: 4px; }
+
+/* lower band */
+.band { border-top: 3px double var(--rule); margin-top: 26px; padding-top: 18px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }
+.band > div { padding: 0 20px; border-left: 1px solid var(--hair); }
+.band > div:first-child { padding-left: 0; border-left: 0; }
+.band h3 { font-size: 21px; line-height: 1.15; }
+.band ul { list-style: none; margin: 8px 0 0; padding: 0; font-family: var(--font-ui); font-size: 14px; display: grid; gap: 8px; }
+.band ul a { text-decoration: underline; text-underline-offset: 3px; }
+
+footer { margin-top: 28px; padding: 16px 0 40px; border-top: 1px solid var(--rule); font-family: var(--font-ui); font-size: 12px; color: var(--muted); }
+footer p { margin: 0 0 6px; max-width: 80ch; }
+
+@media (max-width: 900px) {
+  .front { grid-template-columns: 1fr; }
+  .main-col { padding-right: 0; border-right: 0; }
+  .side-col { padding-left: 0; margin-top: 22px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .band { grid-template-columns: 1fr; gap: 18px; }
+  .band > div { padding: 0; border-left: 0; border-top: 1px solid var(--hair); padding-top: 14px; }
+  .band > div:first-child { border-top: 0; padding-top: 0; }
+}
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  .topgrid { grid-template-columns: 1fr; }
+  .topgrid .imgcol { order: -1; }
+  .topgrid .texts h2 { font-size: 26px; }
+  .row { grid-template-columns: 1fr; }
+  .topbox { padding: 12px 14px 14px; }
+  .sections { justify-content: flex-start; gap: 4px 18px; font-size: 13px; }
+}
+
+/* Additions: staging bar, weather block, image boxes, ad slot */
+.stage { background: #121212; color: #fff; font-family: var(--font-ui); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; text-align: center; padding: 6px 12px; }
+.datebox { display: grid; gap: 2px; }
+.datebox .date { font-family: var(--font-ui); font-size: 14px; font-weight: 600; }
+.wx { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-ui); font-size: 12px; font-weight: 600; color: var(--muted); }
+.wx svg { width: 14px; height: 14px; }
+
+.imgbox { position: relative; overflow: hidden; background: #dfe6e8; }
+.imgbox > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ar-lead { aspect-ratio: 14 / 9; }
+.ar-row { aspect-ratio: 400 / 260; }
+.ar-feature { aspect-ratio: 4 / 3; }
+.ar-small { aspect-ratio: 3 / 2; }
+
+.ad { border-top: 1px solid var(--hair); padding-top: 14px; }
+.ad .label { font-family: var(--font-ui); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; text-align: center; }
+.ad .slot { aspect-ratio: 6 / 5; width: 100%; border: 1px dashed #9a9a9a; background: repeating-linear-gradient(135deg, #fafafa 0 12px, #f2f2f2 12px 24px); display: grid; align-content: center; justify-items: center; text-align: center; gap: 6px; padding: 14px; }
+.ad .slot .size { font-family: var(--font-ui); font-size: 11px; letter-spacing: .1em; color: var(--muted); }
+.ad .slot h4 { font-size: 20px; line-height: 1.15; }
+.ad .slot p { margin: 0; font-size: 14px; color: var(--muted); max-width: 26ch; }
+.ad .slot .cta { font-family: var(--font-ui); font-size: 12px; font-weight: 700; background: var(--accent); color: #fff; padding: 7px 12px; border-radius: 3px; }
+.ad .sold { display: block; }
+.ad .sold img { width: 100%; aspect-ratio: 6 / 5; object-fit: cover; display: block; }
+
+.util { align-items: flex-start; flex-wrap: nowrap; }
+.util .free { flex: none; white-space: nowrap; }
+@media (max-width: 760px) { .util { flex-wrap: wrap; } }
+figcaption a { color: inherit; text-decoration: none; }
+figcaption a:hover { text-decoration: underline; }
+
+</style>
+</head>
+<body>
+<div class="stage">Private test edition · not published</div>
+<div class="page">
+  <div class="util">
+    <div class="datebox"><span class="date">Thursday, December 3, 2026</span><span class="wx" role="img" aria-label="3 degrees Celsius in Blessington"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="#35507a"/></svg><span>3°C</span></span></div>
+    <span class="free">Free to read · No sign-up</span>
+  </div>
+  <header class="mast">
+    <h1>West Wicklow Daily</h1>
+    <p>Blessington · County Wicklow · Your local morning bulletin</p>
+  </header>
+  <nav class="sections" aria-label="Sections">
+    <a href="#top">Top stories</a><a href="#blessington">Blessington</a><a href="#environment">Environment</a><a href="#council">Council</a><a href="#travel">Travel</a>
+  </nav>
+  <div class="front" id="top">
+    <div class="main-col">
+      <section class="topbox" aria-labelledby="lead">
+  <p class="banner"><span>Today's top stories</span></p>
+  <div class="topgrid">
+    <div class="texts">
+      <h2 id="lead"><a href="https://www.eastcoast.fm/news/wicklow-news/trivia-game-boreen-the-brainchild-of-wicklow-man-goes-viral/" rel="noopener">Trivia Game Boreen - The Brainchild Of Wicklow Man Goes Viral</a></h2>
+      
+      <p class="mins">East Coast FM · 1 Dec</p>
+      <div class="second"><h3><a href="https://www.eastcoast.fm/news/wicklow-news/wicklow-man-fondly-recalls-the-late-michael-caines/" rel="noopener">Wicklow Man Fondly Recalls The Late Michael Caine&#x27;s Film Shoot In Kiltegan</a></h3><p class="mins">East Coast FM · 2 Dec</p></div>
+    </div>
+    <div class="imgcol"><figure><div class="imgbox ar-lead"><img src="photos/commons-129087149.jpg" alt="Photo related to: Trivia Game Boreen - The Brainchild Of Wicklow Man Goes Viral" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Remains_of_a_road_leading_into_the_Poulaphouca_Reservoir,_County_Wicklow,_Ireland.jpg" rel="noopener">Photo: Ridiculopathy · CC BY-SA 4.0</a></figcaption></figure></div>
+  </div>
+  <p class="foot">More from West Wicklow below.</p>
+</section>
+      <section class="row" id="environment" aria-labelledby="environment-h">
+  <div><p class="kicker">Wicklow</p><h3 id="environment-h"><a href="https://www.eastcoast.fm/news/wicklow-news/met-eireanns-new-flood-forecast-comes-ten-months-after-storm-chandra-left-homes-underwater/" rel="noopener">Met Éireann&#x27;s New Flood Forecast Comes Ten Months After Storm Chandra Left Homes Underwater</a></h3><p class="mins">East Coast FM · 2 Dec</p></div>
+  <figure><div class="imgbox ar-row"><img src="photos/commons-15814846.jpg" alt="Photo related to: Met Éireann&#x27;s New Flood Forecast Comes Ten Months After Storm Chandra Left Homes Underwater" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg" rel="noopener">Photo: Joe King · CC BY-SA 3.0</a></figcaption></figure>
+</section><section class="row" id="council" aria-labelledby="council-h">
+  <div><p class="kicker">Wicklow</p><h3 id="council-h"><a href="https://www.eastcoast.fm/news/wicklow-news/wicklows-emerging-legal-desert-scorched-landscape-laid-bare-by-lure-of-dublin/" rel="noopener">Wicklow&#x27;s &quot;Emerging Legal Desert&quot; Scorched Landscape Laid Bare By Lure Of Dublin</a></h3><p class="mins">East Coast FM · 1 Dec</p></div>
+  <figure><div class="imgbox ar-row"><img src="photos/commons-15821874.jpg" alt="Photo related to: Wicklow&#x27;s &quot;Emerging Legal Desert&quot; Scorched Landscape Laid Bare By Lure Of Dublin" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg" rel="noopener">Photo: Joe King · CC BY-SA 3.0</a></figcaption></figure>
+</section>
+    </div>
+    <aside class="side-col" aria-label="More stories">
+      <article class="feature" id="blessington">
+  <figure><div class="imgbox ar-feature"><img src="photos/commons-2749001.jpg" alt="Photo related to: New Aughrim Treatment Plant Could Cut Flood Risk and Offer Growth" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Aughrim,_County_Wicklow,_Ireland.JPG" rel="noopener">Photo: Kfm1000 · CC BY-SA 3.0</a></figcaption></figure>
+  <p class="kicker" style="margin-top:12px">Wicklow</p>
+  <h3 style="margin-top:0"><a href="https://www.eastcoast.fm/news/wicklow-news/new-aughrim-treatment-plant-could-cut-flood-risk-and-offer-growth/" rel="noopener">New Aughrim Treatment Plant Could Cut Flood Risk and Offer Growth</a></h3>
+  
+  <p class="mins">East Coast FM · 30 Nov</p>
+</article>
+      <div class="pair"><article><figure><div class="imgbox ar-small"><img src="photos/commons-7585717.jpg" alt="Photo related to: Almost Half A Million in CLÁR Funding For Wicklow Community Projects" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Church_in_Carnew,_County_Wicklow.jpg" rel="noopener">Photo: Ticketautomat · CC BY-SA 2.5</a></figcaption></figure><p class="kicker" style="margin-top:8px">Wicklow</p><h4><a href="https://www.eastcoast.fm/news/wicklow-news/almost-half-a-million-in-clar-funding-for-wicklow-community-projects/" rel="noopener">Almost Half A Million in CLÁR Funding For Wicklow Community Projects</a></h4><p class="mins">East Coast FM · 30 Nov</p></article><article><figure><div class="imgbox ar-small"><img src="photos/commons-101592510.jpg" alt="Photo related to: Wicklow Duo Man The Heart Of Ireland&#x27;s Defense In World Cup Showdown" loading="lazy"></div><figcaption><a href="https://commons.wikimedia.org/wiki/File:Church_Road,_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811087.jpg" rel="noopener">Photo: Sarah777 · CC BY-SA 2.0</a></figcaption></figure><p class="kicker" style="margin-top:8px">Wicklow</p><h4><a href="https://www.eastcoast.fm/news/wicklow-news/wicklow-duo-man-the-heart-of-irelands-defense-in-world-cup-showdown/" rel="noopener">Wicklow Duo Man The Heart Of Ireland&#x27;s Defense In World Cup Showdown</a></h4><p class="mins">East Coast FM · 30 Nov</p></article></div>
+      <aside class="ad" aria-label="Advertisement"><p class="label">Advertisement</p><div class="slot"><span class="size">300 × 250</span><h4>Your business here</h4><p>Reach readers in Blessington and West Wicklow every morning.</p><span class="cta">Advertise with West Wicklow Daily</span></div></aside>
+    </aside>
+  </div>
+  <section class="band" id="travel" aria-label="More">
+  <div><p class="kicker">Wicklow</p><h3><a href="https://www.irishtimes.com/transport/2026/11/27/metrolink-150m-archaeology-contract-awarded-to-wicklow-firm/" rel="noopener">MetroLink €150m archaeology contract awarded to Wicklow firm</a></h3><p class="mins">The Irish Times · 27 Nov</p></div>
+  <div><p class="kicker">Check before you travel</p><ul><li><a href="https://www.met.ie/weather-warnings" rel="noopener">Met Éireann weather warnings</a></li><li><a href="https://www.wicklow.ie/Living/News-Events" rel="noopener">Wicklow County Council: road works and closures</a></li><li><a href="https://www.eastcoast.fm/news/wicklow-news/" rel="noopener">East Coast FM: Wicklow news</a></li></ul></div>
+  <div><p class="kicker">About this bulletin</p><p class="dek" style="margin-top:0">Each morning we gather the local stories that matter to Blessington and County Wicklow, with a link to every original source.</p></div>
+</section>
+  <footer>
+    <p>Summaries are written from public sources. Read the original for full details.</p>
+    <p>An independent local bulletin. Not an official publication of Wicklow County Council. Edition: Thursday, December 3, 2026.</p>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg class="ph" viewBox="0 0 400 260" role="img" aria-label="Illustration: a river, a flood-prone old site and a new site on higher ground">
+            <rect width="400" height="260" fill="#cfe3ea"/>
+            <path d="M0 150 C80 120 160 170 240 150 C300 136 350 150 400 140 V260 H0Z" fill="#8fb27a"/>
+            <path d="M0 190 C90 170 150 214 240 196 C310 182 360 196 400 186 V260 H0Z" fill="#6f9a60"/>
+            <path d="M-10 214 C80 196 140 236 230 216 C310 198 360 224 410 206 V240 C340 258 300 238 230 244 C140 256 90 232 -10 244Z" fill="#4f86a0"/>
+            <g stroke="#e6f3f7" stroke-width="1.5" fill="none" opacity=".7"><path d="M40 224c20-4 40 4 60 0M170 232c20-4 40 4 60 0M290 224c20-4 40 4 60 0"/></g>
+            <g><rect x="52" y="168" width="64" height="30" fill="#bdbdbd"/><rect x="62" y="150" width="14" height="18" fill="#9a9a9a"/><circle cx="96" cy="176" r="9" fill="#d9d9d9" stroke="#8a8a8a"/></g>
+            <path d="M44 200 H124" stroke="#2f6f8a" stroke-width="2" stroke-dasharray="4 3"/>
+            <g><rect x="278" y="96" width="76" height="34" fill="#e8e8e8"/><rect x="290" y="76" width="14" height="20" fill="#bdbdbd"/><circle cx="326" cy="110" r="10" fill="#fff" stroke="#8a8a8a"/><circle cx="346" cy="110" r="10" fill="#fff" stroke="#8a8a8a"/></g>
+            <path d="M126 176 C170 120 220 108 272 110" stroke="#0b6b73" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+            <path d="M272 110l-10-6v12z" fill="#0b6b73"/>
+            <text x="52" y="144" font-family="Libre Franklin, Arial, sans-serif" font-size="11" font-weight="700" fill="#3b3b3b">Current site</text>
+            <text x="280" y="88" font-family="Libre Franklin, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b6b73">Proposed site</text>
+          </svg>

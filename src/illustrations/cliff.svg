@@ -1,0 +1,10 @@
+<svg class="ph" viewBox="0 0 300 200" role="img" aria-label="Illustration: a sea cliff path with a closure barrier">
+              <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9cfdf"/><stop offset="1" stop-color="#e5f0f4"/></linearGradient></defs>
+              <rect width="300" height="200" fill="url(#sea)"/>
+              <path d="M0 120 H300 V200 H0Z" fill="#3f7f99"/>
+              <g stroke="#d6ebf2" stroke-width="1.5" fill="none" opacity=".7"><path d="M20 150c20-5 40 5 60 0M120 168c20-5 40 5 60 0M210 148c20-5 40 5 60 0"/></g>
+              <path d="M300 40 L210 52 L170 92 L150 124 L120 200 H300Z" fill="#7a6f5c"/>
+              <path d="M300 40 L210 52 L180 70 L240 78 L300 70Z" fill="#6f9a60"/>
+              <path d="M262 62 C230 70 200 90 180 112 C168 126 156 150 146 176" fill="none" stroke="#efe7d2" stroke-width="3" stroke-dasharray="6 4"/>
+              <g><rect x="170" y="94" width="3" height="26" fill="#444"/><rect x="156" y="92" width="32" height="10" fill="#fff" stroke="#c0392b" stroke-width="1.5"/><path d="M160 92l8 10M170 92l8 10M180 92l8 10" stroke="#c0392b" stroke-width="2"/></g>
+            </svg>

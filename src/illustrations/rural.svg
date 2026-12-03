@@ -1,0 +1,13 @@
+<svg class="ph" viewBox="0 0 400 260" role="img" aria-label="Illustration: patchwork of rural fields and a community hall">
+            <rect width="400" height="260" fill="#cfe3ea"/>
+            <path d="M0 120 L400 90 V260 H0Z" fill="#9dbb6e"/>
+            <path d="M0 120 L120 112 L90 170 L0 190Z" fill="#c9c36c"/>
+            <path d="M120 112 L260 100 L250 160 L90 170Z" fill="#7da25a"/>
+            <path d="M260 100 L400 90 V150 L250 160Z" fill="#b5b565"/>
+            <path d="M0 190 L90 170 L250 160 L400 150 V260 H0Z" fill="#6f9a60"/>
+            <path d="M0 215 L130 195 L180 260 H0Z" fill="#a8c177"/>
+            <path d="M180 260 L130 195 L400 180 V260Z" fill="#8bb06a"/>
+            <g stroke="#f4f1e4" stroke-width="2" opacity=".6" fill="none"><path d="M120 112 L90 170 L130 195"/><path d="M260 100 L250 160 L300 188"/></g>
+            <g><rect x="170" y="128" width="70" height="34" fill="#f2efe6"/><path d="M164 128 L205 104 L246 128z" fill="#7a3f2b"/><rect x="198" y="140" width="14" height="22" fill="#5b4636"/></g>
+            <g fill="#2f5d3b"><circle cx="60" cy="140" r="12"/><circle cx="330" cy="130" r="14"/><circle cx="354" cy="138" r="10"/></g>
+          </svg>

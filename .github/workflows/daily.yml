@@ -1,0 +1,66 @@
+name: Daily edition
+
+on:
+  schedule:
+    - cron: "15 6 * * *"   # 06:15 UTC every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-edition
+  cancel-in-progress: false
+
+jobs:
+  edition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect stories
+        run: python scripts/collect.py
+
+      - name: Summarise (Gemini free tier, no-AI fallback)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/summarize.py
+
+      - name: Weather
+        run: python scripts/fetch_weather.py
+
+      - name: Images (Wikimedia Commons)
+        run: python scripts/fetch_images.py
+
+      - name: Validate
+        run: python scripts/validate.py
+
+      - name: Build
+        run: python build.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ assets/photos/ dist/ vercel.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "Edition $(TZ=Europe/Dublin date +%F)"
+          git push
+
+      - name: Open an issue when the run fails (nothing was pushed)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "Daily edition failed $(TZ=Europe/Dublin date +%F)" \
+            --body "The daily run failed and nothing was published. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

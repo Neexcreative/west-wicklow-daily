@@ -1,0 +1,29 @@
+/* Additions: staging bar, weather block, image boxes, ad slot */
+.stage { background: #121212; color: #fff; font-family: var(--font-ui); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; text-align: center; padding: 6px 12px; }
+.datebox { display: grid; gap: 2px; }
+.datebox .date { font-family: var(--font-ui); font-size: 14px; font-weight: 600; }
+.wx { display: inline-flex; align-items: center; gap: 4px; font-family: var(--font-ui); font-size: 12px; font-weight: 600; color: var(--muted); }
+.wx svg { width: 14px; height: 14px; }
+
+.imgbox { position: relative; overflow: hidden; background: #dfe6e8; }
+.imgbox > * { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ar-lead { aspect-ratio: 14 / 9; }
+.ar-row { aspect-ratio: 400 / 260; }
+.ar-feature { aspect-ratio: 4 / 3; }
+.ar-small { aspect-ratio: 3 / 2; }
+
+.ad { border-top: 1px solid var(--hair); padding-top: 14px; }
+.ad .label { font-family: var(--font-ui); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; text-align: center; }
+.ad .slot { aspect-ratio: 6 / 5; width: 100%; border: 1px dashed #9a9a9a; background: repeating-linear-gradient(135deg, #fafafa 0 12px, #f2f2f2 12px 24px); display: grid; align-content: center; justify-items: center; text-align: center; gap: 6px; padding: 14px; }
+.ad .slot .size { font-family: var(--font-ui); font-size: 11px; letter-spacing: .1em; color: var(--muted); }
+.ad .slot h4 { font-size: 20px; line-height: 1.15; }
+.ad .slot p { margin: 0; font-size: 14px; color: var(--muted); max-width: 26ch; }
+.ad .slot .cta { font-family: var(--font-ui); font-size: 12px; font-weight: 700; background: var(--accent); color: #fff; padding: 7px 12px; border-radius: 3px; }
+.ad .sold { display: block; }
+.ad .sold img { width: 100%; aspect-ratio: 6 / 5; object-fit: cover; display: block; }
+
+.util { align-items: flex-start; flex-wrap: nowrap; }
+.util .free { flex: none; white-space: nowrap; }
+@media (max-width: 760px) { .util { flex-wrap: wrap; } }
+figcaption a { color: inherit; text-decoration: none; }
+figcaption a:hover { text-decoration: underline; }

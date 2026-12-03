@@ -1,0 +1,12 @@
+<svg class="ph" viewBox="0 0 300 200" role="img" aria-label="Illustration: a round tower, crosses and a green flag">
+              <rect width="300" height="200" fill="#d6e6ee"/>
+              <path d="M0 130 L60 80 L120 120 L190 60 L260 118 L300 96 V200 H0Z" fill="#7f9f8a"/>
+              <path d="M0 150 L80 118 L160 146 L240 112 L300 138 V200 H0Z" fill="#5f8a6b"/>
+              <rect x="0" y="160" width="300" height="40" fill="#4c7a5a"/>
+              <path d="M170 160 L176 70 H194 L200 160Z" fill="#b9b3a6"/>
+              <path d="M173 70 L185 38 L197 70Z" fill="#8f8a7d"/>
+              <rect x="182" y="96" width="6" height="10" fill="#4a463e"/>
+              <g stroke="#cfcabb" stroke-width="4" stroke-linecap="round"><path d="M70 176v-22M62 162h16"/><path d="M110 180v-18M103 169h14"/><path d="M230 178v-20M222 166h16"/></g>
+              <rect x="30" y="40" width="3" height="100" fill="#6b6b6b"/>
+              <path d="M33 42 H88 L78 58 L88 74 H33Z" fill="#1f9d55"/>
+            </svg>

@@ -1,0 +1,36 @@
+{
+  "_note": "Tested 2026-12-03. Only working sources are in 'sources'. 'disabled' lists what failed and why; move an entry back once it works.",
+  "user_agent": "WestWicklowDaily/1.0 (+local news digest; https://github.com/Neexcreative/west-wicklow-daily)",
+  "window_hours": 48,
+  "fill_window_hours": 144,
+  "min_candidates": 8,
+  "max_candidates": 30,
+  "excerpt_chars": 1500,
+  "keywords": [
+    "Blessington", "Wicklow", "Bray", "Greystones", "Arklow", "Newtownmountkennedy",
+    "Baltinglass", "Kilcoole", "Rathdrum", "Aughrim", "Tinahely", "Carnew", "Dunlavin",
+    "Donard", "Valleymount", "Ballyknockan", "Lacken", "Poulaphouca", "Kilbride",
+    "Glendalough", "Roundwood", "Enniskerry", "Delgany", "Ashford", "N81", "Co Wicklow"
+  ],
+  "keyword_pairs": [["Uisce Éireann", "Wicklow"]],
+  "priority_keywords": [
+    "Blessington", "Valleymount", "Ballyknockan", "Lacken", "Poulaphouca", "Kilbride",
+    "Dunlavin", "Donard", "Baltinglass", "N81", "West Wicklow"
+  ],
+  "sources": [
+    {"id": "eastcoast", "name": "East Coast FM", "type": "rss", "url": "https://www.eastcoast.fm/news/wicklow-news/feed.xml", "all_local": true},
+    {"id": "rte", "name": "RTÉ News", "type": "rss", "url": "https://www.rte.ie/feeds/rss/?index=/news/ireland/"},
+    {"id": "irishtimes", "name": "The Irish Times", "type": "rss", "url": "https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?outputType=xml"},
+    {"id": "independent", "name": "Irish Independent", "type": "rss", "url": "https://www.independent.ie/irish-news/rss"},
+    {"id": "leinsterexpress", "name": "Leinster Express", "type": "rss", "url": "https://www.leinsterexpress.ie/news/rss"},
+    {"id": "garda", "name": "An Garda Síochána", "type": "garda_html", "url": "https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/press-releases/{year}/{month}/"},
+    {"id": "met", "name": "Met Éireann", "type": "met_warnings", "url": "https://www.met.ie/warningsxml/rss.xml", "page_url": "https://www.met.ie/warnings", "areas": ["Wicklow", "Ireland"]}
+  ],
+  "disabled": [
+    {"id": "thejournal", "name": "TheJournal.ie", "type": "rss", "url": "https://www.thejournal.ie/feed/", "reason": "robots.txt disallows */feed/ for all user agents."},
+    {"id": "wicklowie", "name": "Wicklow County Council", "type": "html_list", "url": "https://www.wicklow.ie/Living/News-Events", "link_pattern": "/Living/News-Events/[^\"'#?]+", "reason": "Behind a Sucuri JavaScript bot challenge (HTTP 307). We do not bypass bot protection."},
+    {"id": "wicklowpeople", "name": "Wicklow People", "type": "rss", "url": "https://www.independent.ie/regionals/wicklow/rss", "reason": "No public feed found; regional pages return HTTP 403/404."},
+    {"id": "wicklowlive", "name": "Wicklow Live", "type": "rss", "url": "https://www.wicklowlive.ie/feed", "reason": "Domain does not resolve; wicklow.live redirects to East Coast FM, which is already a source."},
+    {"id": "garda_rss", "name": "Garda RSS", "type": "rss", "url": "https://www.garda.ie/en/rss/", "reason": "HTTP 403. The press-release listing page is used instead (garda_html)."}
+  ]
+}

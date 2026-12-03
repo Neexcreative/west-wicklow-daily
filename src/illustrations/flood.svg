@@ -1,0 +1,17 @@
+<svg class="ph" viewBox="0 0 560 360" role="img" aria-label="Illustration: rain clouds over Wicklow hills and a rising river">
+              <defs>
+                <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d6573"/><stop offset="1" stop-color="#a9bcc3"/></linearGradient>
+                <linearGradient id="riv1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e8c9a"/><stop offset="1" stop-color="#2f5d6c"/></linearGradient>
+              </defs>
+              <rect width="560" height="360" fill="url(#sky1)"/>
+              <g fill="#37505c" opacity=".95"><ellipse cx="120" cy="70" rx="110" ry="34"/><ellipse cx="210" cy="60" rx="90" ry="38"/><ellipse cx="380" cy="64" rx="120" ry="36"/><ellipse cx="470" cy="80" rx="90" ry="30"/></g>
+              <g stroke="#cfe0e6" stroke-width="2" stroke-linecap="round" opacity=".7">
+                <path d="M60 110l-10 26M100 118l-10 26M150 112l-10 26M200 120l-10 26M250 110l-10 26M300 118l-10 26M350 112l-10 26M400 120l-10 26M450 112l-10 26M500 118l-10 26M80 160l-10 26M130 168l-10 26M180 160l-10 26M230 170l-10 26M280 160l-10 26M330 168l-10 26M380 160l-10 26M430 170l-10 26M480 160l-10 26"/>
+              </g>
+              <path d="M0 250 L70 200 L130 235 L210 170 L290 230 L360 190 L440 240 L520 195 L560 220 V360 H0Z" fill="#3f5b4a"/>
+              <path d="M0 280 L90 240 L170 270 L260 225 L350 275 L450 240 L560 270 V360 H0Z" fill="#2f4a3b"/>
+              <path d="M0 360 V300 C120 292 200 318 290 306 C390 292 470 312 560 298 V360Z" fill="url(#riv1)"/>
+              <g stroke="#cfe6ec" stroke-width="1.5" fill="none" opacity=".6"><path d="M40 330c30-6 60 6 90 0M200 340c30-6 60 6 90 0M380 332c30-6 60 6 90 0"/></g>
+              <g><rect x="320" y="262" width="34" height="24" fill="#d9d2c4"/><path d="M316 262l21-16 21 16z" fill="#7a3f2b"/><rect x="370" y="268" width="28" height="20" fill="#e6dfd1"/><path d="M366 268l18-13 18 13z" fill="#6b3a2a"/></g>
+              <g transform="translate(20 20)"><rect width="190" height="44" rx="6" fill="#fff" opacity=".92"/><text x="12" y="19" font-family="Libre Franklin, Arial, sans-serif" font-size="12" font-weight="700" fill="#12262b">3-day county outlook</text><circle cx="18" cy="33" r="6" fill="#6bb36b"/><circle cx="40" cy="33" r="6" fill="#f2c230"/><circle cx="62" cy="33" r="6" fill="#e58a2e"/></g>
+            </svg>

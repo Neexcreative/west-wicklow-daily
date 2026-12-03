@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.vercel/
+node_modules/
+.DS_Store
+Thumbs.db
+data/candidates.json
+.claude/settings.local.json
+PROMPT.md
