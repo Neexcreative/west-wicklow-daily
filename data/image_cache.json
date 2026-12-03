@@ -506,5 +506,67 @@
         "title": "File:Greystones - County Wicklow.jpg"
       }
     ]
+  },
+  "kiltegan wicklow village": {
+    "checked": "2026-12-03T00:39:49+00:00",
+    "results": []
+  },
+  "kiltegan wicklow": {
+    "checked": "2026-12-03T00:39:50+00:00",
+    "results": [
+      {
+        "pageid": 54431994,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Humewood_Castle%2C_Kiltegan.jpg/1280px-Humewood_Castle%2C_Kiltegan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Humewood_Castle,_Kiltegan.jpg",
+        "credit": "Book authored by Charles Eastlake - the engraver is not attributed",
+        "license": "Public domain",
+        "title": "File:Humewood Castle, Kiltegan.jpg"
+      }
+    ]
+  },
+  "dublin city street": {
+    "checked": "2026-12-03T00:39:52+00:00",
+    "results": [
+      {
+        "pageid": 86967243,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Cecilia_Street_Temple_Bar_Dublin.jpg/1280px-Cecilia_Street_Temple_Bar_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cecilia_Street_Temple_Bar_Dublin.jpg",
+        "credit": "Oliver Gargan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Cecilia Street Temple Bar Dublin.jpg"
+      },
+      {
+        "pageid": 86967262,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Waiting_on_Bus%2C_Camden_Street_Lower%2C_Dublin.jpg/1280px-Waiting_on_Bus%2C_Camden_Street_Lower%2C_Dublin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Waiting_on_Bus,_Camden_Street_Lower,_Dublin.jpg",
+        "credit": "Oliver Gargan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Waiting on Bus, Camden Street Lower, Dublin.jpg"
+      },
+      {
+        "pageid": 86967263,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Richmond_Street_South%2C_Dublin_City_Graffiti_2.jpg/1280px-Richmond_Street_South%2C_Dublin_City_Graffiti_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richmond_Street_South,_Dublin_City_Graffiti_2.jpg",
+        "credit": "Oliver Gargan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Richmond Street South, Dublin City Graffiti 2.jpg"
+      },
+      {
+        "pageid": 86967269,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Richmond_Street_South%2C_Dublin_City_Graffiti_5.jpg/1280px-Richmond_Street_South%2C_Dublin_City_Graffiti_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Richmond_Street_South,_Dublin_City_Graffiti_5.jpg",
+        "credit": "Oliver Gargan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Richmond Street South, Dublin City Graffiti 5.jpg"
+      },
+      {
+        "pageid": 86968629,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Dublin_City_street_performer_on_Grafton_Street.jpg/1280px-Dublin_City_street_performer_on_Grafton_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_City_street_performer_on_Grafton_Street.jpg",
+        "credit": "Oliver Gargan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Dublin City street performer on Grafton Street.jpg"
+      }
+    ]
   }
 }
