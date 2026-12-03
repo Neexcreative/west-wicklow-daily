@@ -1,5 +1,5 @@
 """Shared helpers: polite HTTP (robots.txt, per-host delay), JSON files, HTML text. Standard library only."""
-import gzip, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import gzip, html, json, os, re, ssl, sys, time, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
@@ -80,6 +80,13 @@ def allowed(url):
 
 # ---------- HTTP ----------
 _last = {}
+# Some servers (e.g. garda.ie) do not send their intermediate certificate. Browsers and Windows fetch it
+# themselves; Linux runners do not. We add the official DigiCert intermediate (scripts/certs/) to the trust
+# store; full verification still applies.
+SSL_CTX = ssl.create_default_context()
+_extra = os.path.join(os.path.dirname(os.path.abspath(__file__)), "certs", "extra-intermediates.pem")
+if os.path.exists(_extra):
+    SSL_CTX.load_verify_locations(cafile=_extra)
 
 def _raw_get(url, timeout=15, accept="*/*", max_bytes=2_000_000):
     host = urllib.parse.urlsplit(url).netloc
@@ -88,7 +95,7 @@ def _raw_get(url, timeout=15, accept="*/*", max_bytes=2_000_000):
         time.sleep(wait)
     _last[host] = time.time()
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Encoding": "gzip"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CTX) as r:
         body = r.read(max_bytes)
         if r.headers.get("Content-Encoding") == "gzip":
             body = gzip.decompress(body)

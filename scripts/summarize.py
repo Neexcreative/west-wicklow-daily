@@ -61,19 +61,19 @@ def gemini(system, user, key):
     }).encode()
     trail = []
     for model in MODELS:
-        for attempt in range(3):
+        for attempt in range(2):  # then move on to the next model
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 data=body, method="POST",
                 headers={"Content-Type": "application/json", "x-goog-api-key": key})
             try:
-                with urllib.request.urlopen(req, timeout=90) as r:
+                with urllib.request.urlopen(req, timeout=60) as r:
                     data = json.loads(r.read().decode("utf-8"))
             except urllib.error.HTTPError as ex:
                 trail.append(f"{model}:{ex.code}")
                 if ex.code in (429, 500, 502, 503, 504):
                     ra = ex.headers.get("Retry-After")
-                    wait = min(int(ra), 30) if ra and ra.isdigit() else 5 * (attempt + 1) ** 2
+                    wait = min(int(ra), 30) if ra and ra.isdigit() else 5 + 10 * attempt
                     log(f"  {model}: HTTP {ex.code}, waiting {wait}s")
                     time.sleep(wait)
                     continue
