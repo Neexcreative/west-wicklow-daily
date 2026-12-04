@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-03",
-    "date_label": "Thursday, December 3, 2026",
-    "updated": "00:39",
+    "date_iso": "2026-12-04",
+    "date_label": "Friday, December 4, 2026",
+    "updated": "06:44",
     "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-03T00:39:54+00:00",
+      "checked_at": "2026-12-04T06:44:16+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,133 +22,56 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 2.0,
-      "condition": "clear",
-      "text": "Clear",
+      "temp": 6.8,
+      "condition": "cloudy",
+      "text": "Cloudy",
       "is_day": false
     },
     "today": {
-      "high": 7.5,
-      "low": 1.9,
-      "rain_chance": 0,
-      "gust_kmh": 22.3
+      "high": 10.2,
+      "low": 3.8,
+      "rain_chance": 12,
+      "gust_kmh": 28.1
     },
     "next": [
       {
-        "day": "Fri",
-        "high": 9.9,
-        "low": 3.2,
-        "condition": "drizzle"
-      },
-      {
         "day": "Sat",
-        "high": 10.3,
-        "low": 4.1,
+        "high": 9.4,
+        "low": 7.8,
         "condition": "drizzle"
       },
       {
         "day": "Sun",
-        "high": 9.6,
-        "low": 6.0,
+        "high": 9.5,
+        "low": 6.2,
         "condition": "drizzle"
       },
       {
         "day": "Mon",
-        "high": 9.7,
-        "low": 8.7,
+        "high": 9.0,
+        "low": 7.3,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Tue",
+        "high": 10.9,
+        "low": 8.0,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c3",
-    "title": "Met Éireann Launches New Flood Forecast Tool Following Storm Chandra",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/met-eireanns-new-flood-forecast-comes-ten-months-after-storm-chandra-left-homes-underwater/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-02T07:18+00:00",
-    "date_label": "2 Dec",
-    "kicker": "Environment",
-    "summary": "Met Éireann has introduced a new county-by-county flood forecast service to give communities earlier warnings. The tool arrives following the severe impact of Storm Chandra, which left homes and businesses across Wicklow underwater.",
-    "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Landscape view in County Wicklow",
-      "illustration": "flood",
-      "photo": "commons-15814846.jpg",
-      "credit": "Joe King",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
-    },
-    "ai": true
-  },
-  "lead_second": {
-    "candidate_id": "c4",
-    "title": "Wicklow Identified As An Emerging Legal Desert Due To Solicitor Shortages",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-emerging-legal-desert-scorched-landscape-laid-bare-by-lure-of-dublin/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-01T06:39+00:00",
-    "date_label": "1 Dec",
-    "kicker": "Council",
-    "image": {
-      "query": "Wicklow town street",
-      "alt": "A street scene in County Wicklow",
-      "illustration": "rural"
-    },
-    "ai": true
-  },
-  "rows": [
-    {
-      "candidate_id": "c2",
-      "title": "Wicklow Journalist Recalls Filming With Michael Caine In Kiltegan",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-man-fondly-recalls-the-late-michael-caines/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-02T11:12+00:00",
-      "date_label": "2 Dec",
-      "kicker": "Wicklow",
-      "summary": "A local journalist has shared his childhood memories of acting alongside the late Sir Michael Caine during a film shoot in the county. He recalled being cast as a younger version of the star's character.",
-      "image": {
-        "query": "Kiltegan Wicklow village",
-        "alt": "Rural village scenery in West Wicklow",
-        "illustration": "rural",
-        "photo": "commons-54431994.jpg",
-        "credit": "Book authored by Charles Eastlake - the engraver is not attributed",
-        "license": "Public domain",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Humewood_Castle,_Kiltegan.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c7",
-      "title": "Wicklow Duo Star In Ireland's Under-17 World Cup Defences",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-duo-man-the-heart-of-irelands-defense-in-world-cup-showdown/",
-      "source": "East Coast FM",
-      "date_iso": "2026-11-30T08:25+00:00",
-      "date_label": "30 Nov",
-      "kicker": "Sport",
-      "summary": "Two young players from Greystones helped anchor the Republic of Ireland defence during their World Cup campaign in Qatar. Both athletes came through local schoolboy football before featuring on the international stage.",
-      "image": {
-        "query": "Greystones County Wicklow",
-        "alt": "Coastal view near Greystones",
-        "illustration": "cliff",
-        "photo": "commons-10112887.jpg",
-        "credit": "sarah777",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:A_DART_train_in_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811056.jpg"
-      },
-      "ai": true
-    }
-  ],
-  "feature": {
-    "candidate_id": "c1",
-    "title": "Blessington Creator's Irish Trivia Game Boreen Goes Global",
+    "candidate_id": "c5",
+    "title": "West Wicklow Man's Trivia Game Goes Global",
     "url": "https://www.eastcoast.fm/news/wicklow-news/trivia-game-boreen-the-brainchild-of-wicklow-man-goes-viral/",
     "source": "East Coast FM",
     "date_iso": "2026-12-01T07:45+00:00",
     "date_label": "1 Dec",
-    "kicker": "Blessington",
-    "summary": "A daily puzzle game created by a Blessington man for his friends has attracted hundreds of thousands of players daily. The Irish trivia challenge has now expanded its reach to the UK and the United States.",
+    "kicker": "West Wicklow",
+    "summary": "A daily Irish trivia game created by Manor Kilbride man Oisín McKnight has attracted hundreds of thousands of players. Boreen has now expanded its reach to England, Scotland and the United States.",
     "image": {
       "query": "Blessington Lakes",
-      "alt": "Scenic view of Blessington Lakes in West Wicklow",
+      "alt": "Scenic view of West Wicklow landscape near Blessington",
       "illustration": "rural",
       "photo": "commons-129087149.jpg",
       "credit": "Ridiculopathy",
@@ -157,19 +80,116 @@
     },
     "ai": true
   },
+  "lead_second": {
+    "candidate_id": "c4",
+    "title": "Met Éireann Launches New Flood Forecasting Tool",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/met-eireanns-new-flood-forecast-comes-ten-months-after-storm-chandra-left-homes-underwater/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-02T07:18+00:00",
+    "date_label": "2 Dec",
+    "kicker": "Environment",
+    "image": {
+      "query": "Wicklow Mountains",
+      "alt": "Mountain landscape in County Wicklow",
+      "illustration": "flood"
+    },
+    "ai": true
+  },
+  "rows": [
+    {
+      "candidate_id": "c2",
+      "title": "Wicklow Duos Lead Ireland's Under-17 World Cup Bid",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-wonders-lead-ireland-charge-hoping-to-reign-over-spain/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-03T08:24+00:00",
+      "date_label": "3 Dec",
+      "kicker": "Sport",
+      "summary": "Greystones captain Kian Quigley and Kilcoole defender Josh O'Connor are set to start for Ireland against Spain in Qatar. Both players have been central to the team's progress following a dramatic penalty shoot-out win over the Ivory Coast.",
+      "image": {
+        "query": "Greystones coastline",
+        "alt": "Coasting view of Greystones in County Wicklow",
+        "illustration": "rural",
+        "photo": "commons-171135235.jpg",
+        "credit": "Pocyun photograph",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greystone_Beach_02.jpg"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c1",
+      "title": "Calls For Arts Capital Funding To Cover New Venues",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/local-td-reiterates-calls-for-arklow-entertainment-hub-as-funding-plan-leaves-town-short-changed/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-03T08:49+00:00",
+      "date_label": "3 Dec",
+      "kicker": "Wicklow",
+      "summary": "A local TD has argued that arts funding should pay for brand new entertainment spaces in towns like Arklow rather than just improving existing facilities. He noted that the town lacks a proper performance venue despite having a population of 16,000.",
+      "image": {
+        "query": "Arklow town",
+        "alt": "Town view of Arklow in County Wicklow",
+        "illustration": "rural",
+        "photo": "commons-151179051.jpg",
+        "credit": "Garry Dickinson",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_Castle_Wall,_Arklow,_Wicklow_-_geograph.org.uk_-_6547578.jpg"
+      },
+      "ai": true
+    }
+  ],
+  "feature": {
+    "candidate_id": "c3",
+    "title": "Wicklow Journalist Recalls Childhood Film Shoot With Michael Caine",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-man-fondly-recalls-the-late-michael-caines/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-02T11:12+00:00",
+    "date_label": "2 Dec",
+    "kicker": "Community",
+    "summary": "A Wicklow journalist has fondly remembered being cast as a younger version of Sir Michael Caine in a 2002 film shoot in Kiltegan. Max Kane was just four years old at the time when he sat on a bench opposite the late actor.",
+    "image": {
+      "query": "Wicklow village",
+      "alt": "Traditional Irish village streetscape",
+      "illustration": "rural",
+      "photo": "commons-22313758.jpg",
+      "credit": "J.-H. Janßen",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Glenealo_Valley_Miners_Village_01.JPG"
+    },
+    "ai": true
+  },
   "pair": [
     {
-      "candidate_id": "c5",
-      "title": "Planning Submitted For New Aughrim Wastewater Treatment Plant",
+      "candidate_id": "c6",
+      "title": "Wicklow Highlighted As Emerging Legal Desert",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-emerging-legal-desert-scorched-landscape-laid-bare-by-lure-of-dublin/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-01T06:39+00:00",
+      "date_label": "1 Dec",
+      "kicker": "Courts",
+      "summary": "Research from the Law Society of Ireland has placed Wicklow among a group of counties experiencing a shortage of solicitors. A former president warned that rural and regional communities could struggle to access legal representation.",
+      "image": {
+        "query": "Wicklow landscape",
+        "alt": "Rural Wicklow countryside",
+        "illustration": "rural",
+        "photo": "commons-7584351.jpg",
+        "credit": "Ticketautomat",
+        "license": "CC BY-SA 2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_aus_dem_Wicklow_Mountains_Nationalpark1.jpg"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c7",
+      "title": "New Treatment Plant Planned For Aughrim",
       "url": "https://www.eastcoast.fm/news/wicklow-news/new-aughrim-treatment-plant-could-cut-flood-risk-and-offer-growth/",
       "source": "East Coast FM",
       "date_iso": "2026-11-30T16:22+00:00",
       "date_label": "30 Nov",
-      "kicker": "Council",
-      "summary": "Uisce Éireann has lodged a planning application for a modern treatment plant in Killacloran to replace existing facilities. The project aims to improve local water quality and support future village growth.",
+      "kicker": "Environment",
+      "summary": "Uisce Éireann has submitted a planning application for a modern wastewater treatment plant at Killacloran to replace the existing flood-prone site. A statutory public consultation period is currently open for local residents.",
       "image": {
         "query": "Aughrim Wicklow village",
-        "alt": "The village of Aughrim in County Wicklow",
+        "alt": "River landscape in Aughrim village",
         "illustration": "aughrim",
         "photo": "commons-126185182.jpg",
         "credit": "David Purchase",
@@ -177,40 +197,20 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Approaching_Aughrim_on_the_R763_-_geograph.org.uk_-_4072717.jpg"
       },
       "ai": true
-    },
-    {
-      "candidate_id": "c8",
-      "title": "Wicklow Firm Secures Major Archaeological Contract For MetroLink",
-      "url": "https://www.irishtimes.com/transport/2026/11/27/metrolink-150m-archaeology-contract-awarded-to-wicklow-firm/",
-      "source": "The Irish Times",
-      "date_iso": "2026-11-27T20:54+00:00",
-      "date_label": "27 Nov",
-      "kicker": "Business",
-      "summary": "A Wicklow-based archaeological company has been awarded a significant contract for the upcoming rail line project. The firm will handle the identification and preservation of artefacts along the northern section of the route.",
-      "image": {
-        "query": "Dublin city street",
-        "alt": "Urban street scene representing the rail project context",
-        "illustration": "rural",
-        "photo": "commons-86967243.jpg",
-        "credit": "Oliver Gargan",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Cecilia_Street_Temple_Bar_Dublin.jpg"
-      },
-      "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c6",
-    "title": "Rural Wicklow Projects Receive Funding Boost Under CLÁR Programme",
+    "candidate_id": "c8",
+    "title": "Government Funding Boost For South And West Wicklow Projects",
     "url": "https://www.eastcoast.fm/news/wicklow-news/almost-half-a-million-in-clar-funding-for-wicklow-community-projects/",
     "source": "East Coast FM",
     "date_iso": "2026-11-30T10:33+00:00",
     "date_label": "30 Nov",
-    "kicker": "Community",
-    "summary": "Several community initiatives across south and west Wicklow have been awarded government funding to support local facilities. The grants will benefit projects ranging from walking tracks to sensory rooms in rural areas.",
+    "kicker": "Council",
+    "summary": "Seven community projects across Shillelagh, Carnew, Knockananna and Rathcoyle have secured nearly half a million euro under the CLÁR programme. The funding will support local initiatives including a new walking track, pitch resurfacing, and a heritage trail.",
     "image": {
-      "query": "Shillelagh Wicklow village",
-      "alt": "Village street in rural County Wicklow",
+      "query": "Wicklow countryside",
+      "alt": "Rolling hills in rural County Wicklow",
       "illustration": "rural"
     },
     "ai": true
