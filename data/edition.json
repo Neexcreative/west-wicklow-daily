@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-04",
-    "date_label": "Friday, December 4, 2026",
-    "updated": "06:44",
-    "mode": "gemini (gemini-flash-lite-latest)",
+    "date_iso": "2026-12-05",
+    "date_label": "Saturday, December 5, 2026",
+    "updated": "15:38",
+    "mode": "gemini (gemini-flash-latest)",
     "validation": {
-      "checked_at": "2026-12-04T06:44:16+00:00",
+      "checked_at": "2026-12-05T15:38:35+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,112 +22,92 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 6.8,
+      "temp": 8.1,
       "condition": "cloudy",
       "text": "Cloudy",
-      "is_day": false
+      "is_day": true
     },
     "today": {
-      "high": 10.2,
-      "low": 3.8,
-      "rain_chance": 12,
-      "gust_kmh": 28.1
+      "high": 9.9,
+      "low": 7.4,
+      "rain_chance": 98,
+      "gust_kmh": 32.8
     },
     "next": [
       {
-        "day": "Sat",
-        "high": 9.4,
-        "low": 7.8,
-        "condition": "drizzle"
-      },
-      {
         "day": "Sun",
-        "high": 9.5,
-        "low": 6.2,
+        "high": 10.5,
+        "low": 7.2,
         "condition": "drizzle"
       },
       {
         "day": "Mon",
         "high": 9.0,
-        "low": 7.3,
+        "low": 5.9,
         "condition": "drizzle"
       },
       {
         "day": "Tue",
-        "high": 10.9,
-        "low": 8.0,
+        "high": 10.4,
+        "low": 6.0,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Wed",
+        "high": 10.8,
+        "low": 7.4,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c5",
-    "title": "West Wicklow Man's Trivia Game Goes Global",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/trivia-game-boreen-the-brainchild-of-wicklow-man-goes-viral/",
+    "candidate_id": "c1",
+    "title": "Donard Teenager Wins Category At National Portrait Prize",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/donards-isla-case-wins-national-young-portrait-prize-award-for-radiohead-inspired-self-portrait/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-01T07:45+00:00",
-    "date_label": "1 Dec",
+    "date_iso": "2026-12-04T08:28+00:00",
+    "date_label": "4 Dec",
     "kicker": "West Wicklow",
-    "summary": "A daily Irish trivia game created by Manor Kilbride man Oisín McKnight has attracted hundreds of thousands of players. Boreen has now expanded its reach to England, Scotland and the United States.",
+    "summary": "Sixteen-year-old Isla Case from Donard has won the 16-to-18 category at the AIB Young Portrait Prize. Her oil painting was inspired by music, earning her art supplies and a cash prize at the National Gallery of Ireland.",
     "image": {
-      "query": "Blessington Lakes",
-      "alt": "Scenic view of West Wicklow landscape near Blessington",
+      "query": "Donard Wicklow village",
+      "alt": "The rural village of Donard in West Wicklow",
       "illustration": "rural",
-      "photo": "commons-129087149.jpg",
-      "credit": "Ridiculopathy",
-      "license": "CC BY-SA 4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Remains_of_a_road_leading_into_the_Poulaphouca_Reservoir,_County_Wicklow,_Ireland.jpg"
+      "photo": "commons-14568354.jpg",
+      "credit": "Sarah777",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Donard,_County_Wicklow_-_geograph.org.uk_-_1774366.jpg"
     },
     "ai": true
   },
   "lead_second": {
-    "candidate_id": "c4",
-    "title": "Met Éireann Launches New Flood Forecasting Tool",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/met-eireanns-new-flood-forecast-comes-ten-months-after-storm-chandra-left-homes-underwater/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-02T07:18+00:00",
-    "date_label": "2 Dec",
-    "kicker": "Environment",
+    "candidate_id": "c3",
+    "title": "Mountain Slopes Provide Perfect Conditions For Wicklow Christmas Trees",
+    "url": "https://www.irishtimes.com/ireland/2026/12/03/a-growing-business-how-one-wicklow-family-has-nurtured-its-christmas-tree-sales/",
+    "source": "The Irish Times",
+    "date_iso": "2026-12-05T06:00+00:00",
+    "date_label": "5 Dec",
+    "kicker": "Business",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Mountain landscape in County Wicklow",
-      "illustration": "flood"
+      "alt": "Hills and slopes of the Wicklow Mountains",
+      "illustration": "xmas"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c2",
-      "title": "Wicklow Duos Lead Ireland's Under-17 World Cup Bid",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-wonders-lead-ireland-charge-hoping-to-reign-over-spain/",
+      "candidate_id": "c4",
+      "title": "Merck Arklow Workers Face Second Christmas Without Redundancy Terms",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/arklow-merck-workers-hostages-as-uncertainty-over-redundancy-enters-14th-month/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-03T08:24+00:00",
-      "date_label": "3 Dec",
-      "kicker": "Sport",
-      "summary": "Greystones captain Kian Quigley and Kilcoole defender Josh O'Connor are set to start for Ireland against Spain in Qatar. Both players have been central to the team's progress following a dramatic penalty shoot-out win over the Ivory Coast.",
+      "date_iso": "2026-12-04T11:32+00:00",
+      "date_label": "4 Dec",
+      "kicker": "Business",
+      "summary": "Staff at the Vale Road facility remain without agreed severance packages 14 months after the plant's planned closure was confirmed. Recent conciliation talks concluded without an agreement, leaving around 100 workers facing continued uncertainty.",
       "image": {
-        "query": "Greystones coastline",
-        "alt": "Coasting view of Greystones in County Wicklow",
-        "illustration": "rural",
-        "photo": "commons-171135235.jpg",
-        "credit": "Pocyun photograph",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Greystone_Beach_02.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c1",
-      "title": "Calls For Arts Capital Funding To Cover New Venues",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/local-td-reiterates-calls-for-arklow-entertainment-hub-as-funding-plan-leaves-town-short-changed/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-03T08:49+00:00",
-      "date_label": "3 Dec",
-      "kicker": "Wicklow",
-      "summary": "A local TD has argued that arts funding should pay for brand new entertainment spaces in towns like Arklow rather than just improving existing facilities. He noted that the town lacks a proper performance venue despite having a population of 16,000.",
-      "image": {
-        "query": "Arklow town",
-        "alt": "Town view of Arklow in County Wicklow",
+        "query": "Arklow town Wicklow",
+        "alt": "Town street in Arklow, County Wicklow",
         "illustration": "rural",
         "photo": "commons-151179051.jpg",
         "credit": "Garry Dickinson",
@@ -135,61 +115,61 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_Castle_Wall,_Arklow,_Wicklow_-_geograph.org.uk_-_6547578.jpg"
       },
       "ai": true
+    },
+    {
+      "candidate_id": "c2",
+      "title": "Late Bray Off-Licence Cofounder Leaves Estate Worth Over Eight Million",
+      "url": "https://www.irishtimes.com/ireland/2026/12/05/obriens-wine-cofounder-jim-obrien-leaves-82m-estate/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-05T15:03+00:00",
+      "date_label": "5 Dec",
+      "kicker": "Business",
+      "summary": "Jim O'Brien, who helped build the O'Brien's Wine chain from a single grocery shop in Bray, left an estate valued at nearly 8.2 million euro. Probate records also detailed two sports cars left in his will.",
+      "image": {
+        "query": "Bray seafront Wicklow",
+        "alt": "Seafront and promenade in Bray",
+        "illustration": "cliff",
+        "photo": "commons-3912477.jpg",
+        "credit": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray,_County_Wicklow,_Ireland_(1424638165).jpg"
+      },
+      "ai": true
     }
   ],
   "feature": {
-    "candidate_id": "c3",
-    "title": "Wicklow Journalist Recalls Childhood Film Shoot With Michael Caine",
+    "candidate_id": "c7",
+    "title": "Kiltegan Film Shoot Remembered Following Death Of Michael Caine",
     "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-man-fondly-recalls-the-late-michael-caines/",
     "source": "East Coast FM",
     "date_iso": "2026-12-02T11:12+00:00",
     "date_label": "2 Dec",
-    "kicker": "Community",
-    "summary": "A Wicklow journalist has fondly remembered being cast as a younger version of Sir Michael Caine in a 2002 film shoot in Kiltegan. Max Kane was just four years old at the time when he sat on a bench opposite the late actor.",
+    "kicker": "West Wicklow",
+    "summary": "Wicklow journalist Max Kane has recalled sitting opposite Michael Caine on a film set in Kiltegan during the 2002 production of The Actors. Kane was chosen as a four-year-old to play a younger version of the late actor's character.",
     "image": {
-      "query": "Wicklow village",
-      "alt": "Traditional Irish village streetscape",
+      "query": "Kiltegan Wicklow",
+      "alt": "Village view of Kiltegan in West Wicklow",
       "illustration": "rural",
-      "photo": "commons-22313758.jpg",
-      "credit": "J.-H. Janßen",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Glenealo_Valley_Miners_Village_01.JPG"
+      "photo": "commons-54431994.jpg",
+      "credit": "Book authored by Charles Eastlake - the engraver is not attributed",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Humewood_Castle,_Kiltegan.jpg"
     },
     "ai": true
   },
   "pair": [
     {
-      "candidate_id": "c6",
-      "title": "Wicklow Highlighted As Emerging Legal Desert",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-emerging-legal-desert-scorched-landscape-laid-bare-by-lure-of-dublin/",
+      "candidate_id": "c8",
+      "title": "Met Éireann Launches County Flood Service After Storm Chandra Damage",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/met-eireanns-new-flood-forecast-comes-ten-months-after-storm-chandra-left-homes-underwater/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-01T06:39+00:00",
-      "date_label": "1 Dec",
-      "kicker": "Courts",
-      "summary": "Research from the Law Society of Ireland has placed Wicklow among a group of counties experiencing a shortage of solicitors. A former president warned that rural and regional communities could struggle to access legal representation.",
-      "image": {
-        "query": "Wicklow landscape",
-        "alt": "Rural Wicklow countryside",
-        "illustration": "rural",
-        "photo": "commons-7584351.jpg",
-        "credit": "Ticketautomat",
-        "license": "CC BY-SA 2.5",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_aus_dem_Wicklow_Mountains_Nationalpark1.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c7",
-      "title": "New Treatment Plant Planned For Aughrim",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/new-aughrim-treatment-plant-could-cut-flood-risk-and-offer-growth/",
-      "source": "East Coast FM",
-      "date_iso": "2026-11-30T16:22+00:00",
-      "date_label": "30 Nov",
-      "kicker": "Environment",
-      "summary": "Uisce Éireann has submitted a planning application for a modern wastewater treatment plant at Killacloran to replace the existing flood-prone site. A statutory public consultation period is currently open for local residents.",
+      "date_iso": "2026-12-02T07:18+00:00",
+      "date_label": "2 Dec",
+      "kicker": "Weather",
+      "summary": "A twice-daily flood forecasting map now offers three-day assessments of rising water risks across Irish counties. The launch follows severe flooding in Aughrim earlier this year, where homes were submerged and residents displaced.",
       "image": {
         "query": "Aughrim Wicklow village",
-        "alt": "River landscape in Aughrim village",
+        "alt": "Riverside area in Aughrim, County Wicklow",
         "illustration": "aughrim",
         "photo": "commons-126185182.jpg",
         "credit": "David Purchase",
@@ -197,20 +177,40 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Approaching_Aughrim_on_the_R763_-_geograph.org.uk_-_4072717.jpg"
       },
       "ai": true
+    },
+    {
+      "candidate_id": "c6",
+      "title": "Wicklow Defenders Anchor Ireland Lineup In World Cup Knockout",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-wonders-lead-ireland-charge-hoping-to-reign-over-spain/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-03T08:24+00:00",
+      "date_label": "3 Dec",
+      "kicker": "Sport",
+      "summary": "Captain Kian Quigley of Greystones and Kilcoole defender Josh O'Connor were selected to face Spain in Qatar at the Under-17 World Cup. The pair have logged more minutes than any other players in the tournament squad.",
+      "image": {
+        "query": "Greystones harbour Wicklow",
+        "alt": "Harbour area at Greystones",
+        "illustration": "cliff",
+        "photo": "commons-3912480.jpg",
+        "credit": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray,_County_Wicklow,_Ireland_(1424621143).jpg"
+      },
+      "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c8",
-    "title": "Government Funding Boost For South And West Wicklow Projects",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/almost-half-a-million-in-clar-funding-for-wicklow-community-projects/",
+    "candidate_id": "c5",
+    "title": "TD Urges Arts Grants To Fund New Performance Venues",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/local-td-reiterates-calls-for-arklow-entertainment-hub-as-funding-plan-leaves-town-short-changed/",
     "source": "East Coast FM",
-    "date_iso": "2026-11-30T10:33+00:00",
-    "date_label": "30 Nov",
-    "kicker": "Council",
-    "summary": "Seven community projects across Shillelagh, Carnew, Knockananna and Rathcoyle have secured nearly half a million euro under the CLÁR programme. The funding will support local initiatives including a new walking track, pitch resurfacing, and a heritage trail.",
+    "date_iso": "2026-12-03T08:49+00:00",
+    "date_label": "3 Dec",
+    "kicker": "Community",
+    "summary": "Deputy Brian Brennan has asked for arts capital funding to support brand-new cultural spaces in towns lacking facilities. He highlighted Arklow, arguing the 16,000-strong town has no suitable entertainment hall.",
     "image": {
-      "query": "Wicklow countryside",
-      "alt": "Rolling hills in rural County Wicklow",
+      "query": "Arklow bridge Wicklow",
+      "alt": "Bridge over the river in Arklow",
       "illustration": "rural"
     },
     "ai": true
