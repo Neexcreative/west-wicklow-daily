@@ -864,5 +864,79 @@
         "title": "File:The Harbour in Greystones, County Wicklow (2) - geograph.org.uk - 1810117.jpg"
       }
     ]
+  },
+  "bray county wicklow": {
+    "checked": "2026-12-06T15:39:53+00:00",
+    "results": [
+      {
+        "pageid": 82093899,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Dawn_in_Bray%2C_Co.Wicklow.jpg/1280px-Dawn_in_Bray%2C_Co.Wicklow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg",
+        "credit": "Kentiekem",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Dawn in Bray, Co.Wicklow.jpg"
+      },
+      {
+        "pageid": 109389274,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Bray_Beach%2C_County_Wicklow%2C_Ireland_-_geograph.org.uk_-_2533873.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Beach,_County_Wicklow,_Ireland_-_geograph.org.uk_-_2533873.jpg",
+        "credit": "Christine Matthews",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Bray Beach, County Wicklow, Ireland - geograph.org.uk - 2533873.jpg"
+      },
+      {
+        "pageid": 125833393,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Bray_Harbour_-_harbour_wall%2C_Bray%2C_Co._Wicklow_-_geograph.org.uk_-_4034418.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Harbour_-_harbour_wall,_Bray,_Co._Wicklow_-_geograph.org.uk_-_4034418.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Bray Harbour - harbour wall, Bray, Co. Wicklow - geograph.org.uk - 4034418.jpg"
+      },
+      {
+        "pageid": 125833440,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Bray_Harbour_-_steps_in_harbour_wall%2C_Bray%2C_Co._Wicklow_-_geograph.org.uk_-_4034429.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Harbour_-_steps_in_harbour_wall,_Bray,_Co._Wicklow_-_geograph.org.uk_-_4034429.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Bray Harbour - steps in harbour wall, Bray, Co. Wicklow - geograph.org.uk - 4034429.jpg"
+      },
+      {
+        "pageid": 125916577,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bray_Railway_Station%2C_Bray%2C_Co._Wicklow_-_geograph.org.uk_-_4044932.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Railway_Station,_Bray,_Co._Wicklow_-_geograph.org.uk_-_4044932.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Bray Railway Station, Bray, Co. Wicklow - geograph.org.uk - 4044932.jpg"
+      }
+    ]
+  },
+  "arklow": {
+    "checked": "2026-12-06T15:39:55+00:00",
+    "results": [
+      {
+        "pageid": 151179051,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Arklow_Castle_Wall%2C_Arklow%2C_Wicklow_-_geograph.org.uk_-_6547578.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_Castle_Wall,_Arklow,_Wicklow_-_geograph.org.uk_-_6547578.jpg",
+        "credit": "Garry Dickinson",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Arklow Castle Wall, Arklow, Wicklow - geograph.org.uk - 6547578.jpg"
+      },
+      {
+        "pageid": 115850447,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/22346_leaving_Arklow_for_Rosslare_-_geograph.org.uk_-_3277847.jpg/1280px-22346_leaving_Arklow_for_Rosslare_-_geograph.org.uk_-_3277847.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:22346_leaving_Arklow_for_Rosslare_-_geograph.org.uk_-_3277847.jpg",
+        "credit": "Robin Parkes",
+        "license": "CC BY-SA 2.0",
+        "title": "File:22346 leaving Arklow for Rosslare - geograph.org.uk - 3277847.jpg"
+      },
+      {
+        "pageid": 143215788,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Arklow_-_geograph.org.uk_-_6032035.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_-_geograph.org.uk_-_6032035.jpg",
+        "credit": "N Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Arklow - geograph.org.uk - 6032035.jpg"
+      }
+    ]
   }
 }
