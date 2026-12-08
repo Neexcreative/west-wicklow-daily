@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-06",
-    "date_label": "Sunday, December 6, 2026",
-    "updated": "15:39",
+    "date_iso": "2026-12-08",
+    "date_label": "Tuesday, December 8, 2026",
+    "updated": "18:22",
     "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-06T15:39:57+00:00",
+      "checked_at": "2026-12-08T18:22:11+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,133 +22,133 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 9.7,
+      "temp": 10.0,
       "condition": "cloudy",
       "text": "Cloudy",
-      "is_day": true
+      "is_day": false
     },
     "today": {
-      "high": 10.2,
-      "low": 5.6,
-      "rain_chance": 14,
-      "gust_kmh": 27.0
+      "high": 10.3,
+      "low": 7.2,
+      "rain_chance": 46,
+      "gust_kmh": 33.5
     },
     "next": [
       {
-        "day": "Mon",
-        "high": 9.4,
-        "low": 7.7,
-        "condition": "drizzle"
-      },
-      {
-        "day": "Tue",
-        "high": 10.4,
-        "low": 7.5,
+        "day": "Wed",
+        "high": 11.0,
+        "low": 9.2,
         "condition": "rain"
       },
       {
-        "day": "Wed",
-        "high": 10.2,
-        "low": 7.7,
+        "day": "Thu",
+        "high": 11.0,
+        "low": 7.5,
         "condition": "drizzle"
       },
       {
-        "day": "Thu",
-        "high": 10.5,
-        "low": 7.4,
+        "day": "Fri",
+        "high": 8.6,
+        "low": 6.4,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Sat",
+        "high": 10.9,
+        "low": 8.0,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c6",
-    "title": "Donard Teenager Wins National Young Portrait Prize",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/donards-isla-case-wins-national-young-portrait-prize-award-for-radiohead-inspired-self-portrait/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-04T08:28+00:00",
-    "date_label": "4 Dec",
-    "kicker": "West Wicklow",
-    "summary": "Sixteen-year-old Isla Case from Donard has won the 16-18 year-old category at the AIB Young Portrait Prize. Her oil on canvas self-portrait, titled Immersed, was inspired by music and won at a ceremony at the National Gallery of Ireland.",
+    "candidate_id": "c1",
+    "title": "Bray Swimming Pool Chemical Burns Case Settled For €500,000",
+    "url": "https://www.irishtimes.com/crime-law/courts/2026/12/08/autistic-man-settles-case-over-chemical-burns-at-bray-swimming-pool-for-500000/",
+    "source": "The Irish Times",
+    "date_iso": "2026-12-08T17:08+00:00",
+    "date_label": "8 Dec",
+    "kicker": "Courts",
+    "summary": "A young man who suffered severe chemical burns after falling into sulphuric acid at a Bray leisure centre has settled his High Court action. He entered an unlocked storage room and knocked over the bottle, requiring surgical treatment and skin grafts.",
     "image": {
-      "query": "Donard Wicklow village",
-      "alt": "Rural village landscape in West Wicklow",
+      "query": "Bray County Wicklow",
+      "alt": "Coastal view of Bray in County Wicklow",
       "illustration": "rural",
-      "photo": "commons-14568354.jpg",
-      "credit": "Sarah777",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Donard,_County_Wicklow_-_geograph.org.uk_-_1774366.jpg"
+      "photo": "commons-82093899.jpg",
+      "credit": "Kentiekem",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
     },
     "ai": true
   },
   "lead_second": {
-    "candidate_id": "c4",
-    "title": "Family Christmas Tree Farm Thrives in Wicklow Mountains",
-    "url": "https://www.irishtimes.com/ireland/2026/12/03/a-growing-business-how-one-wicklow-family-has-nurtured-its-christmas-tree-sales/",
-    "source": "The Irish Times",
-    "date_iso": "2026-12-05T06:00+00:00",
-    "date_label": "5 Dec",
-    "kicker": "Environment",
+    "candidate_id": "c3",
+    "title": "Small Craft Warning Issued For Wicklow Head",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-08T11:37+00:00",
+    "date_label": "8 Dec",
+    "kicker": "Weather",
     "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Mountain landscape in County Wicklow",
-      "illustration": "xmas"
+      "query": "Wicklow Head",
+      "alt": "Wicklow coastline and sea",
+      "illustration": "flood"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c2",
-      "title": "World Champion Cyclist Reflects on Wicklow Roots",
-      "url": "https://www.independent.ie/county/wicklow/lara-gillespie-on-irish-cyclings-rise-grand-tours-and-what-s-next-after-making-history-at-team-ireland-awards/a/165367128.html",
-      "source": "Irish Independent",
-      "date_iso": "2026-12-06T05:30+00:00",
-      "date_label": "6 Dec",
-      "kicker": "Wicklow",
-      "summary": "World champion cyclist Lara Gillespie has discussed her recent success after being named Female Athlete of the Year. She highlighted the importance of returning home to her Wicklow base after competing in cycling's Grand Tours.",
+      "candidate_id": "c5",
+      "title": "Greystones Students Visit Leinster House And Government Buildings",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/tanaiste-welcomes-st-laurences-ns-students-to-leinster-house/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-07T18:27+00:00",
+      "date_label": "7 Dec",
+      "kicker": "Community",
+      "summary": "Over 90 sixth-class students from St Laurence's National School in Greystones travelled to Dublin for a full tour of the Dáil and Seanad. The group also visited Government Buildings to meet the Tánaiste and ask him questions.",
       "image": {
-        "query": "Wicklow landscape",
-        "alt": "Scenic view in County Wicklow",
+        "query": "Greystones County Wicklow",
+        "alt": "Greystones coastal town in Wicklow",
         "illustration": "rural",
-        "photo": "commons-7584351.jpg",
-        "credit": "Ticketautomat",
-        "license": "CC BY-SA 2.5",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_aus_dem_Wicklow_Mountains_Nationalpark1.jpg"
+        "photo": "commons-10112887.jpg",
+        "credit": "sarah777",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_DART_train_in_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811056.jpg"
       },
       "ai": true
     },
     {
-      "candidate_id": "c3",
-      "title": "Late Bray Wine Cofounder Leaves Multi-Million Estate",
-      "url": "https://www.irishtimes.com/ireland/2026/12/05/obriens-wine-cofounder-jim-obrien-leaves-82m-estate/",
-      "source": "The Irish Times",
-      "date_iso": "2026-12-05T15:03+00:00",
-      "date_label": "5 Dec",
+      "candidate_id": "c4",
+      "title": "An Tóchar Wins Silver Medal For Irish Language Work",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/bualadh-bos-an-tochar-add-irish-language-award-to-county-football-success/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-08T08:38+00:00",
+      "date_label": "8 Dec",
       "kicker": "Wicklow",
-      "summary": "Probate records show that Jim O'Brien, cofounder of the O'Briens Wine off-licence group, left an estate valued at almost €8.2 million. The businessman, who lived on Quinsborough Road in Bray, was known for his love of sports cars.",
+      "summary": "Wicklow senior football champions An Tóchar have been recognised at a ceremony in Croke Park for promoting the Irish language. The Roundwood club runs various activities including table quizzes as Gaeilge and support for bilingual families.",
       "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Coastal town of Bray",
+        "query": "Roundwood County Wicklow",
+        "alt": "Roundwood village in County Wicklow",
         "illustration": "rural",
-        "photo": "commons-82093899.jpg",
-        "credit": "Kentiekem",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
+        "photo": "commons-126052160.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Byrne_%5E_Woods_(1),_Main_Street,_Roundwood,_Co._Wicklow_-_geograph.org.uk_-_4060954.jpg"
       },
       "ai": true
     }
   ],
   "feature": {
-    "candidate_id": "c1",
-    "title": "Unfinished five-bedroom Wicklow mansion with swimming pool put on market for €850,000",
-    "url": "https://www.independent.ie/county/wicklow/unfinished-five-bedroom-wicklow-mansion-with-swimming-pool-put-on-market-for-850000/a/165484254.html",
+    "candidate_id": "c2",
+    "title": "Dublin Business School lecturer from Wexford charged with theft in Wicklow",
+    "url": "https://www.independent.ie/county/wicklow/dublin-business-school-lecturer-from-wexford-charged-with-theft-in-wicklow/a/165579033.html",
     "source": "Irish Independent",
-    "date_iso": "2026-12-06T05:30+00:00",
-    "date_label": "6 Dec",
+    "date_iso": "2026-12-08T16:20+00:00",
+    "date_label": "8 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Photo related to: Unfinished five-bedroom Wicklow mansion with swimming pool put on market for €850,000",
+      "alt": "Photo related to: Dublin Business School lecturer from Wexford charged with theft in Wicklow",
       "illustration": "rural",
       "photo": "commons-15814846.jpg",
       "credit": "Joe King",
@@ -159,59 +159,59 @@
   },
   "pair": [
     {
-      "candidate_id": "c5",
-      "title": "Arklow Merck Workers \"Hostages\" As Uncertainty Over Redundancy Enters 14th Month",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/arklow-merck-workers-hostages-as-uncertainty-over-redundancy-enters-14th-month/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-04T11:32+00:00",
-      "date_label": "4 Dec",
+      "candidate_id": "c6",
+      "title": "O’Briens Wine cofounder Jim O’Brien leaves €8.2m estate",
+      "url": "https://www.irishtimes.com/ireland/2026/12/05/obriens-wine-cofounder-jim-obrien-leaves-82m-estate/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-05T15:03+00:00",
+      "date_label": "5 Dec",
       "kicker": "Wicklow",
       "summary": "",
       "image": {
-        "query": "Arklow",
-        "alt": "Photo related to: Arklow Merck Workers \"Hostages\" As Uncertainty Over Redundancy Enters 14th Month",
-        "illustration": "xmas",
-        "photo": "commons-151179051.jpg",
-        "credit": "Garry Dickinson",
+        "query": "Bray",
+        "alt": "Photo related to: O’Briens Wine cofounder Jim O’Brien leaves €8.2m estate",
+        "illustration": "rural",
+        "photo": "commons-129350312.jpg",
+        "credit": "Des Blenkinsopp",
         "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_Castle_Wall,_Arklow,_Wicklow_-_geograph.org.uk_-_6547578.jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lake_near_Bray_-_geograph.org.uk_-_4495266.jpg"
       },
       "ai": false
     },
     {
       "candidate_id": "c7",
-      "title": "Local TD Reiterates Calls For Arklow Entertainment Hub As Funding Plan Leaves Town Short-Changed",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/local-td-reiterates-calls-for-arklow-entertainment-hub-as-funding-plan-leaves-town-short-changed/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-03T08:49+00:00",
-      "date_label": "3 Dec",
+      "title": "A growing business: How one Wicklow family has nurtured its Christmas Tree sales",
+      "url": "https://www.irishtimes.com/ireland/2026/12/03/a-growing-business-how-one-wicklow-family-has-nurtured-its-christmas-tree-sales/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-05T06:00+00:00",
+      "date_label": "5 Dec",
       "kicker": "Wicklow",
       "summary": "",
       "image": {
-        "query": "Arklow",
-        "alt": "Photo related to: Local TD Reiterates Calls For Arklow Entertainment Hub As Funding Plan Leaves Town Short-Changed",
-        "illustration": "rural",
-        "photo": "commons-115850447.jpg",
-        "credit": "Robin Parkes",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:22346_leaving_Arklow_for_Rosslare_-_geograph.org.uk_-_3277847.jpg"
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: A growing business: How one Wicklow family has nurtured its Christmas Tree sales",
+        "illustration": "xmas",
+        "photo": "commons-15821874.jpg",
+        "credit": "Joe King",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
       },
       "ai": false
     }
   ],
   "band_story": {
     "candidate_id": "c8",
-    "title": "Wicklow Wonders Lead Ireland Charge Hoping To Reign Over Spain",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-wonders-lead-ireland-charge-hoping-to-reign-over-spain/",
+    "title": "Arklow Merck Workers \"Hostages\" As Uncertainty Over Redundancy Enters 14th Month",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/arklow-merck-workers-hostages-as-uncertainty-over-redundancy-enters-14th-month/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-03T08:24+00:00",
-    "date_label": "3 Dec",
+    "date_iso": "2026-12-04T11:32+00:00",
+    "date_label": "4 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
-      "query": "Greystones",
-      "alt": "Photo related to: Wicklow Wonders Lead Ireland Charge Hoping To Reign Over Spain",
-      "illustration": "rural"
+      "query": "Arklow",
+      "alt": "Photo related to: Arklow Merck Workers \"Hostages\" As Uncertainty Over Redundancy Enters 14th Month",
+      "illustration": "xmas"
     },
     "ai": false
   },
