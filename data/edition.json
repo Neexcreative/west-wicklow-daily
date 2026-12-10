@@ -8,85 +8,81 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-09",
-    "date_label": "Wednesday, December 9, 2026",
-    "updated": "20:56",
-    "mode": "gemini (gemini-flash-lite-latest)",
+    "date_iso": "2026-12-10",
+    "date_label": "Thursday, December 10, 2026",
+    "updated": "22:40",
+    "mode": "gemini (gemini-flash-latest)",
     "validation": {
-      "checked_at": "2026-12-09T20:56:23+00:00",
+      "checked_at": "2026-12-10T22:40:12+00:00",
       "stories": 8,
-      "notes": [
-        "band_story: summary not confirmed by source (fifty, five, thousand) -> summary removed",
-        "rows[1]: headline not confirmed (hundred) -> original title",
-        "pair[0]: summary not confirmed by source (five, hundred, thousand) -> summary removed"
-      ]
+      "notes": []
     }
   },
   "weather": {
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 10.4,
-      "condition": "drizzle",
-      "text": "Drizzle",
+      "temp": 8.1,
+      "condition": "cloudy",
+      "text": "Cloudy",
       "is_day": false
     },
     "today": {
-      "high": 11.0,
-      "low": 8.9,
-      "rain_chance": 81,
-      "gust_kmh": 43.6
+      "high": 11.2,
+      "low": 8.0,
+      "rain_chance": 100,
+      "gust_kmh": 51.8
     },
     "next": [
       {
-        "day": "Thu",
-        "high": 10.9,
-        "low": 7.9,
-        "condition": "drizzle"
-      },
-      {
         "day": "Fri",
-        "high": 7.9,
-        "low": 4.5,
-        "condition": "drizzle"
+        "high": 8.0,
+        "low": 5.5,
+        "condition": "cloudy"
       },
       {
         "day": "Sat",
-        "high": 11.3,
-        "low": 5.7,
+        "high": 10.9,
+        "low": 6.0,
         "condition": "rain"
       },
       {
         "day": "Sun",
-        "high": 11.9,
-        "low": 4.8,
+        "high": 8.8,
+        "low": 5.9,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Mon",
+        "high": 12.9,
+        "low": 8.8,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c2",
-    "title": "Glendalough Festival Named European Live Event Of The Year",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-beyond-the-pale-named-european-live-event-of-the-year/",
+    "candidate_id": "c1",
+    "title": "Wicklow Fibre Broadband Take-Up Lags Behind High Network Coverage",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/half-of-wicklow-households-are-paying-for-internet-speed-they-dont-use/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-09T09:50+00:00",
-    "date_label": "9 Dec",
-    "kicker": "Top story",
-    "summary": "Beyond the Pale at the Glendalough Estate has won European Live Event of the Year at the Access All Areas Awards in London. Organisers are preparing for its upcoming sixth edition, which features acts such as Bonobo, Basement Jaxx, Leon Bridges and Eve.",
+    "date_iso": "2026-12-10T18:58+00:00",
+    "date_label": "10 Dec",
+    "kicker": "West Wicklow",
+    "summary": "Figures from ComReg show fibre broadband is now available to almost all homes across County Wicklow, including rural western areas. However, only around half of local households have actually switched to an active fibre connection.",
     "image": {
-      "query": "Glendalough Wicklow",
-      "alt": "Scenic view of the valley and round tower at Glendalough",
-      "illustration": "glendalough",
-      "photo": "commons-204381949.jpg",
-      "credit": "PhotoAbian",
+      "query": "Blessington town Wicklow",
+      "alt": "Street view in Blessington, County Wicklow",
+      "illustration": "rural",
+      "photo": "commons-150843016.jpg",
+      "credit": "Ridiculopathy",
       "license": "CC0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_a_small_stream_-_Upper_Lake_-_Glendalough_-_County_Wicklow_-_Ireland.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_Four_Stone_Tree_in_Blessington_01.jpg"
     },
     "ai": true
   },
   "lead_second": {
-    "candidate_id": "c1",
-    "title": "Seabirds Found Dead After Mystery Oil Spill Off Wicklow Coast",
+    "candidate_id": "c4",
+    "title": "Mystery Oil Spill Off Wicklow Coast Harms Coastal Seabirds",
     "url": "https://www.irishtimes.com/environment/2026/12/09/seabirds-found-dead-and-dying-after-mystery-oil-spill-off-wicklow-coast/",
     "source": "The Irish Times",
     "date_iso": "2026-12-09T19:11+00:00",
@@ -94,107 +90,103 @@
     "kicker": "Environment",
     "image": {
       "query": "Brittas Bay Wicklow",
-      "alt": "Sandy beach and coastline along Brittas Bay in County Wicklow",
-      "illustration": "rural"
+      "alt": "Coastal sand dunes and sea at Brittas Bay",
+      "illustration": "cliff"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c3",
-      "title": "New Bray Concert Series Announces Damien Dempsey As Sunday Headliner",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/under-the-giant-bray-festival-sees-damien-dempsey-join-headliners/",
+      "candidate_id": "c2",
+      "title": "Free Walk-In Flu And Covid Clinic Scheduled For Newtownmountkennedy",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/free-walk-in-flu-clinic-in-newtownmountkennedy/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-09T08:23+00:00",
-      "date_label": "9 Dec",
-      "kicker": "Blessington",
-      "summary": "Bray's new outdoor concert series at the Carlisle Grounds has secured the green light for three nights of live music next summer. Damien Dempsey will close the weekend event on Sunday night alongside local singer-songwriter Dave Lofts.",
+      "date_iso": "2026-12-10T18:36+00:00",
+      "date_label": "10 Dec",
+      "kicker": "Health",
+      "summary": "The HSE is running a free walk-in vaccination clinic at Kiladreenan in Newtownmountkennedy on Tuesday 22nd December. Eligible adults and children aged two to seventeen can attend without an appointment.",
       "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Coastal view of Bray town and headland in County Wicklow",
-        "illustration": "aughrim",
+        "query": "Newtownmountkennedy Wicklow",
+        "alt": "Village street in Newtownmountkennedy",
+        "illustration": "xmas",
+        "photo": "commons-103842118.jpg",
+        "credit": "Sarah777",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_in_Newtownmountkennedy,_County_Wicklow_-_geograph.org.uk_-_1889145.jpg"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c7",
+      "title": "EPA Investigates Odour Complaints Linked To Bray Packaging Plant",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/bray-residents-endure-extreme-odours-as-epa-logs-125-complaints-against-packaging-firm/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-09T07:52+00:00",
+      "date_label": "9 Dec",
+      "kicker": "Environment",
+      "summary": "The Environmental Protection Agency has received 125 complaints regarding odours and air pollution from a packaging facility in Bray. Inspectors issued multiple non-compliance notices after detecting smells beyond the site boundary.",
+      "image": {
+        "query": "Bray Wicklow",
+        "alt": "Town and landscape of Bray, County Wicklow",
+        "illustration": "rural",
         "photo": "commons-82093899.jpg",
         "credit": "Kentiekem",
         "license": "CC BY-SA 4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
       },
       "ai": true
-    },
-    {
-      "candidate_id": "c4",
-      "title": "Bray Residents Endure \"Extreme\" Odours As EPA Logs 125 Complaints Against Packaging Firm",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/bray-residents-endure-extreme-odours-as-epa-logs-125-complaints-against-packaging-firm/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-09T07:52+00:00",
-      "date_label": "9 Dec",
-      "kicker": "Council",
-      "summary": "The Environmental Protection Agency has received numerous complaints regarding air pollution and odours linked to a packaging facility in Bray. Inspectors issued multiple non-compliance notices following investigations at the site.",
-      "image": {
-        "query": "Bray County Wicklow",
-        "alt": "View of the town and coastline in Bray",
-        "illustration": "rural",
-        "photo": "commons-109389274.jpg",
-        "credit": "Christine Matthews",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Beach,_County_Wicklow,_Ireland_-_geograph.org.uk_-_2533873.jpg"
-      },
-      "ai": true
     }
   ],
   "feature": {
-    "candidate_id": "c8",
-    "title": "An Tóchar Honoured For Irish Language Work At Croke Park",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/bualadh-bos-an-tochar-add-irish-language-award-to-county-football-success/",
+    "candidate_id": "c5",
+    "title": "Glendalough Festival Beyond The Pale Wins European Live Event Award",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-beyond-the-pale-named-european-live-event-of-the-year/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-08T08:38+00:00",
-    "date_label": "8 Dec",
-    "kicker": "West Wicklow",
-    "summary": "Wicklow senior football champions An Tóchar have received a silver medal at a ceremony in Croke Park for their efforts in promoting the Irish language. The Roundwood club was recognised for running bilingual initiatives, table quizzes as Gaeilge, and pop-up Gaeltachts.",
+    "date_iso": "2026-12-09T09:50+00:00",
+    "date_label": "9 Dec",
+    "kicker": "Wicklow",
+    "summary": "Beyond the Pale has won European Live Event of the Year at the AAA Awards in London. The festival, held on the Glendalough Estate, took the top prize ahead of its sixth edition scheduled for next June.",
     "image": {
-      "query": "Roundwood County Wicklow",
-      "alt": "Rural Wicklow landscape near Roundwood village",
-      "illustration": "rural",
-      "photo": "commons-126052160.jpg",
-      "credit": "P L Chadwick",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Byrne_%5E_Woods_(1),_Main_Street,_Roundwood,_Co._Wicklow_-_geograph.org.uk_-_4060954.jpg"
+      "query": "Glendalough Estate Wicklow",
+      "alt": "Woodland and valley on the Glendalough Estate",
+      "illustration": "glendalough"
     },
     "ai": true
   },
   "pair": [
     {
-      "candidate_id": "c7",
-      "title": "Man Settles Case Over Chemical Burns At Bray Leisure Centre",
-      "url": "https://www.irishtimes.com/crime-law/courts/2026/12/08/autistic-man-settles-case-over-chemical-burns-at-bray-swimming-pool-for-500000/",
-      "source": "The Irish Times",
-      "date_iso": "2026-12-08T17:08+00:00",
-      "date_label": "8 Dec",
-      "kicker": "Courts",
-      "summary": "",
+      "candidate_id": "c6",
+      "title": "Damien Dempsey To Headline New Outdoor Concert Series In Bray",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/under-the-giant-bray-festival-sees-damien-dempsey-join-headliners/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-09T08:23+00:00",
+      "date_label": "9 Dec",
+      "kicker": "Community",
+      "summary": "Damien Dempsey has joined the line-up for Under the Giant, a new concert series taking place at the Carlisle Grounds in Bray. Wicklow County Council has approved the three-night music event for August.",
       "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Coastal scenery around Bray in County Wicklow",
-        "illustration": "rural",
-        "photo": "commons-125833393.jpg",
-        "credit": "P L Chadwick",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Harbour_-_harbour_wall,_Bray,_Co._Wicklow_-_geograph.org.uk_-_4034418.jpg"
+        "query": "Carlisle Grounds Bray",
+        "alt": "Carlisle Grounds sports ground in Bray",
+        "illustration": "cliff",
+        "photo": "commons-112236560.jpg",
+        "credit": "Florian Christoph",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carlisle_Grounds,_Bray_Wanderers.jpg"
       },
       "ai": true
     },
     {
-      "candidate_id": "c6",
-      "title": "Small Craft Warning Issued For All Coasts Of Ireland",
+      "candidate_id": "c3",
+      "title": "Met Éireann Issues Small Craft Warning For All Irish Coasts",
       "url": "https://www.met.ie/warnings",
       "source": "Met Éireann",
-      "date_iso": "2026-12-08T19:41+00:00",
-      "date_label": "8 Dec",
+      "date_iso": "2026-12-10T15:18+00:00",
+      "date_label": "10 Dec",
       "kicker": "Weather",
-      "summary": "Met Éireann has issued a small craft warning covering all coasts of Ireland. Southwesterly winds are expected to veer westerly and reach force six or higher.",
+      "summary": "Met Éireann has issued a small craft warning covering all coastal waters around Ireland. Winds from the south to southwest veering west are forecast to reach force six or higher.",
       "image": {
         "query": "Wicklow coastline",
-        "alt": "Rough sea and waves crashing against the Irish coast",
-        "illustration": "flood",
+        "alt": "Rough sea along the rocky Wicklow coast",
+        "illustration": "cliff",
         "photo": "commons-115362016.jpg",
         "credit": "William Murphy from Dublin, Ireland",
         "license": "CC BY-SA 2.0",
@@ -204,20 +196,20 @@
     }
   ],
   "band_story": {
-    "candidate_id": "c5",
-    "title": "Community Rallies Around Wicklow Teenager After Medical Emergency",
-    "url": "https://www.independent.ie/county/wicklow/community-rallies-around-wicklow-teenager-after-brain-haemorrhage-in-germany/a/165667262.html",
-    "source": "Irish Independent",
-    "date_iso": "2026-12-09T05:30+00:00",
-    "date_label": "9 Dec",
-    "kicker": "Community",
+    "candidate_id": "c8",
+    "title": "Autistic man settles case over chemical burns at Bray swimming pool for €500,000",
+    "url": "https://www.irishtimes.com/crime-law/courts/2026/12/08/autistic-man-settles-case-over-chemical-burns-at-bray-swimming-pool-for-500000/",
+    "source": "The Irish Times",
+    "date_iso": "2026-12-08T17:08+00:00",
+    "date_label": "8 Dec",
+    "kicker": "Wicklow",
     "summary": "",
     "image": {
-      "query": "Greystones Wicklow",
-      "alt": "Coastal view of the harbour and town in Greystones",
+      "query": "Bray",
+      "alt": "Photo related to: Autistic man settles case over chemical burns at Bray swimming pool for €500,000",
       "illustration": "rural"
     },
-    "ai": true
+    "ai": false
   },
   "travel_links": [
     {
