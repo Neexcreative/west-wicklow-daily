@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-10",
-    "date_label": "Thursday, December 10, 2026",
-    "updated": "22:40",
+    "date_iso": "2026-12-11",
+    "date_label": "Friday, December 11, 2026",
+    "updated": "23:29",
     "mode": "gemini (gemini-flash-latest)",
     "validation": {
-      "checked_at": "2026-12-10T22:40:12+00:00",
+      "checked_at": "2026-12-11T23:29:33+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,194 +22,198 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 8.1,
+      "temp": 4.5,
       "condition": "cloudy",
       "text": "Cloudy",
       "is_day": false
     },
     "today": {
-      "high": 11.2,
-      "low": 8.0,
-      "rain_chance": 100,
-      "gust_kmh": 51.8
+      "high": 7.6,
+      "low": 3.9,
+      "rain_chance": 73,
+      "gust_kmh": 35.6
     },
     "next": [
       {
-        "day": "Fri",
-        "high": 8.0,
-        "low": 5.5,
-        "condition": "cloudy"
-      },
-      {
         "day": "Sat",
-        "high": 10.9,
-        "low": 6.0,
+        "high": 11.4,
+        "low": 4.9,
         "condition": "rain"
       },
       {
         "day": "Sun",
-        "high": 8.8,
-        "low": 5.9,
+        "high": 8.7,
+        "low": 4.8,
         "condition": "drizzle"
       },
       {
         "day": "Mon",
-        "high": 12.9,
-        "low": 8.8,
+        "high": 12.2,
+        "low": 8.7,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Tue",
+        "high": 10.5,
+        "low": 7.9,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c1",
-    "title": "Wicklow Fibre Broadband Take-Up Lags Behind High Network Coverage",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/half-of-wicklow-households-are-paying-for-internet-speed-they-dont-use/",
+    "candidate_id": "c2",
+    "title": "Katie Taylor to Receive BBC Lifetime Achievement Award",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/brays-katie-taylor-to-receive-bbc-lifetime-achievement-award/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-10T18:58+00:00",
-    "date_label": "10 Dec",
-    "kicker": "West Wicklow",
-    "summary": "Figures from ComReg show fibre broadband is now available to almost all homes across County Wicklow, including rural western areas. However, only around half of local households have actually switched to an active fibre connection.",
+    "date_iso": "2026-12-11T06:40+00:00",
+    "date_label": "11 Dec",
+    "kicker": "Top story",
+    "summary": "Bray boxer Katie Taylor will be honoured with the Lifetime Achievement Award at the BBC Sports Personality of the Year ceremony on Sunday. The recognition comes after she concluded her career at Croke Park with an Olympic gold medal and undisputed world titles.",
     "image": {
-      "query": "Blessington town Wicklow",
-      "alt": "Street view in Blessington, County Wicklow",
-      "illustration": "rural",
-      "photo": "commons-150843016.jpg",
-      "credit": "Ridiculopathy",
-      "license": "CC0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:The_Four_Stone_Tree_in_Blessington_01.jpg"
+      "query": "Bray Head Wicklow",
+      "alt": "Coastal view of Bray Head in County Wicklow",
+      "illustration": "cliff",
+      "photo": "commons-15066745.jpg",
+      "credit": "Terence wiki",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DART_train_approaching_Bray_from_Bray_Head_Wicklow_Ireland_2010.jpg"
     },
     "ai": true
   },
   "lead_second": {
     "candidate_id": "c4",
-    "title": "Mystery Oil Spill Off Wicklow Coast Harms Coastal Seabirds",
-    "url": "https://www.irishtimes.com/environment/2026/12/09/seabirds-found-dead-and-dying-after-mystery-oil-spill-off-wicklow-coast/",
-    "source": "The Irish Times",
-    "date_iso": "2026-12-09T19:11+00:00",
-    "date_label": "9 Dec",
-    "kicker": "Environment",
+    "title": "Free Walk-In Flu and Covid Clinic Set for Newtownmountkennedy",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/free-walk-in-flu-clinic-in-newtownmountkennedy/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-10T18:36+00:00",
+    "date_label": "10 Dec",
+    "kicker": "Health",
     "image": {
-      "query": "Brittas Bay Wicklow",
-      "alt": "Coastal sand dunes and sea at Brittas Bay",
-      "illustration": "cliff"
+      "query": "Newtownmountkennedy landscape",
+      "alt": "Landscape around Newtownmountkennedy in County Wicklow",
+      "illustration": "rural"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c2",
-      "title": "Free Walk-In Flu And Covid Clinic Scheduled For Newtownmountkennedy",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/free-walk-in-flu-clinic-in-newtownmountkennedy/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-10T18:36+00:00",
-      "date_label": "10 Dec",
-      "kicker": "Health",
-      "summary": "The HSE is running a free walk-in vaccination clinic at Kiladreenan in Newtownmountkennedy on Tuesday 22nd December. Eligible adults and children aged two to seventeen can attend without an appointment.",
+      "candidate_id": "c5",
+      "title": "Rescuers Aid Oiled Seabirds Found Along Wicklow Coast",
+      "url": "https://www.irishtimes.com/environment/2026/12/09/seabirds-found-dead-and-dying-after-mystery-oil-spill-off-wicklow-coast/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-09T19:11+00:00",
+      "date_label": "9 Dec",
+      "kicker": "Environment",
+      "summary": "Wildlife rescuers have recovered dead and hypothermic seabirds affected by an oil spill off the Wicklow coast. Several birds were collected from beaches at Greystones and Brittas Bay, with concerns that others perished far out at sea.",
       "image": {
-        "query": "Newtownmountkennedy Wicklow",
-        "alt": "Village street in Newtownmountkennedy",
-        "illustration": "xmas",
-        "photo": "commons-103842118.jpg",
-        "credit": "Sarah777",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_in_Newtownmountkennedy,_County_Wicklow_-_geograph.org.uk_-_1889145.jpg"
+        "query": "Brittas Bay Wicklow",
+        "alt": "Sandy beach and dunes at Brittas Bay",
+        "illustration": "cliff",
+        "photo": "commons-2385472.jpg",
+        "credit": "Original uploader was Sarah777 at en.wikipedia",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:R750_Brittas_Bay.jpg"
       },
       "ai": true
     },
     {
-      "candidate_id": "c7",
-      "title": "EPA Investigates Odour Complaints Linked To Bray Packaging Plant",
+      "candidate_id": "c6",
+      "title": "Glendalough Festival Beyond the Pale Wins European Award",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-beyond-the-pale-named-european-live-event-of-the-year/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-09T09:50+00:00",
+      "date_label": "9 Dec",
+      "kicker": "Community",
+      "summary": "The Glendalough Estate music festival Beyond the Pale has been named European Live Event of the Year at the AAA Awards in London. The sixth edition of the event is scheduled to take place in June 2027.",
+      "image": {
+        "query": "Glendalough valley",
+        "alt": "Valley and lakes at Glendalough",
+        "illustration": "glendalough",
+        "photo": "commons-62763869.jpg",
+        "credit": "Millars",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Condado_de_Wicklow_-_Glendalough_-_20080314122854.jpg"
+      },
+      "ai": true
+    }
+  ],
+  "feature": {
+    "candidate_id": "c3",
+    "title": "High Fibre Broadband Coverage in Wicklow Meets Slow Take-Up",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/half-of-wicklow-households-are-paying-for-internet-speed-they-dont-use/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-10T18:58+00:00",
+    "date_label": "10 Dec",
+    "kicker": "West Wicklow",
+    "summary": "ComReg data shows that between 90 and 100 percent of Wicklow premises can now access fibre broadband, extending into the rural west of the county. However, only around half of local households have activated a fibre connection.",
+    "image": {
+      "query": "Blessington Lakes",
+      "alt": "Scenic view over Blessington Lakes",
+      "illustration": "rural",
+      "photo": "commons-129087149.jpg",
+      "credit": "Ridiculopathy",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Remains_of_a_road_leading_into_the_Poulaphouca_Reservoir,_County_Wicklow,_Ireland.jpg"
+    },
+    "ai": true
+  },
+  "pair": [
+    {
+      "candidate_id": "c8",
+      "title": "EPA Investigates Persistent Odour Complaints Against Bray Firm",
       "url": "https://www.eastcoast.fm/news/wicklow-news/bray-residents-endure-extreme-odours-as-epa-logs-125-complaints-against-packaging-firm/",
       "source": "East Coast FM",
       "date_iso": "2026-12-09T07:52+00:00",
       "date_label": "9 Dec",
       "kicker": "Environment",
-      "summary": "The Environmental Protection Agency has received 125 complaints regarding odours and air pollution from a packaging facility in Bray. Inspectors issued multiple non-compliance notices after detecting smells beyond the site boundary.",
+      "summary": "The Environmental Protection Agency has recorded 125 complaints over fumes and odours linked to Alert Packaging in Bray. Regulators issued multiple non-compliance notices after detecting odour nuisance spreading beyond the site boundary.",
       "image": {
         "query": "Bray Wicklow",
-        "alt": "Town and landscape of Bray, County Wicklow",
-        "illustration": "rural",
+        "alt": "Town and landscape of Bray in County Wicklow",
+        "illustration": "cliff",
         "photo": "commons-82093899.jpg",
         "credit": "Kentiekem",
         "license": "CC BY-SA 4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
       },
       "ai": true
-    }
-  ],
-  "feature": {
-    "candidate_id": "c5",
-    "title": "Glendalough Festival Beyond The Pale Wins European Live Event Award",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-beyond-the-pale-named-european-live-event-of-the-year/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-09T09:50+00:00",
-    "date_label": "9 Dec",
-    "kicker": "Wicklow",
-    "summary": "Beyond the Pale has won European Live Event of the Year at the AAA Awards in London. The festival, held on the Glendalough Estate, took the top prize ahead of its sixth edition scheduled for next June.",
-    "image": {
-      "query": "Glendalough Estate Wicklow",
-      "alt": "Woodland and valley on the Glendalough Estate",
-      "illustration": "glendalough"
     },
-    "ai": true
-  },
-  "pair": [
     {
-      "candidate_id": "c6",
-      "title": "Damien Dempsey To Headline New Outdoor Concert Series In Bray",
+      "candidate_id": "c7",
+      "title": "Damien Dempsey Confirmed for Bray Outdoor Concert Series",
       "url": "https://www.eastcoast.fm/news/wicklow-news/under-the-giant-bray-festival-sees-damien-dempsey-join-headliners/",
       "source": "East Coast FM",
       "date_iso": "2026-12-09T08:23+00:00",
       "date_label": "9 Dec",
       "kicker": "Community",
-      "summary": "Damien Dempsey has joined the line-up for Under the Giant, a new concert series taking place at the Carlisle Grounds in Bray. Wicklow County Council has approved the three-night music event for August.",
+      "summary": "Wicklow County Council has granted permission for Under The Giant, a three-night concert series at the Carlisle Grounds in Bray next August. Damien Dempsey and local artist Dave Lofts are among the acts scheduled to perform.",
       "image": {
-        "query": "Carlisle Grounds Bray",
-        "alt": "Carlisle Grounds sports ground in Bray",
+        "query": "Bray seafront",
+        "alt": "Seafront promenade at Bray",
         "illustration": "cliff",
-        "photo": "commons-112236560.jpg",
-        "credit": "Florian Christoph",
-        "license": "CC BY 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Carlisle_Grounds,_Bray_Wanderers.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c3",
-      "title": "Met Éireann Issues Small Craft Warning For All Irish Coasts",
-      "url": "https://www.met.ie/warnings",
-      "source": "Met Éireann",
-      "date_iso": "2026-12-10T15:18+00:00",
-      "date_label": "10 Dec",
-      "kicker": "Weather",
-      "summary": "Met Éireann has issued a small craft warning covering all coastal waters around Ireland. Winds from the south to southwest veering west are forecast to reach force six or higher.",
-      "image": {
-        "query": "Wicklow coastline",
-        "alt": "Rough sea along the rocky Wicklow coast",
-        "illustration": "cliff",
-        "photo": "commons-115362016.jpg",
-        "credit": "William Murphy from Dublin, Ireland",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Day_I_Went_On_The_DART_To_Howth_(2123860156).jpg"
+        "photo": "commons-470556.jpg",
+        "credit": "No machine-readable author provided. Tournesol assumed (based on copyright claims).",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_seafront.jpg"
       },
       "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c8",
-    "title": "Autistic man settles case over chemical burns at Bray swimming pool for €500,000",
-    "url": "https://www.irishtimes.com/crime-law/courts/2026/12/08/autistic-man-settles-case-over-chemical-burns-at-bray-swimming-pool-for-500000/",
-    "source": "The Irish Times",
-    "date_iso": "2026-12-08T17:08+00:00",
-    "date_label": "8 Dec",
-    "kicker": "Wicklow",
-    "summary": "",
+    "candidate_id": "c1",
+    "title": "Met Éireann Issues Small Craft Warning for All Irish Coasts",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-11T07:23+00:00",
+    "date_label": "11 Dec",
+    "kicker": "Weather",
+    "summary": "A small craft warning has been issued for all coasts of Ireland. South to southwest winds veering west are forecast to reach force six or higher on 12 December.",
     "image": {
-      "query": "Bray",
-      "alt": "Photo related to: Autistic man settles case over chemical burns at Bray swimming pool for €500,000",
-      "illustration": "rural"
+      "query": "Wicklow coastline",
+      "alt": "Rugged coastline in County Wicklow",
+      "illustration": "flood"
     },
-    "ai": false
+    "ai": true
   },
   "travel_links": [
     {
