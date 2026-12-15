@@ -1724,5 +1724,62 @@
         "title": "File:R750 road in the town centre, Wicklow Town - geograph.org.uk - 6566230.jpg"
       }
     ]
+  },
+  "roundwood wicklow village": {
+    "checked": "2026-12-15T01:37:59+00:00",
+    "results": []
+  },
+  "roundwood wicklow": {
+    "checked": "2026-12-15T01:37:59+00:00",
+    "results": []
+  },
+  "newtownmountkennedy wicklow village": {
+    "checked": "2026-12-15T01:38:00+00:00",
+    "results": [
+      {
+        "pageid": 116271205,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Victorian_age_Model_World%2C_now_closed_-_geograph.org.uk_-_3353837.jpg/1280px-Victorian_age_Model_World%2C_now_closed_-_geograph.org.uk_-_3353837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Victorian_age_Model_World,_now_closed_-_geograph.org.uk_-_3353837.jpg",
+        "credit": "Jo Turner",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Victorian age Model World, now closed - geograph.org.uk - 3353837.jpg"
+      },
+      {
+        "pageid": 116271282,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Russborough_House_Model_World%2C_now_closed_-_geograph.org.uk_-_3353857.jpg/1280px-Russborough_House_Model_World%2C_now_closed_-_geograph.org.uk_-_3353857.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Russborough_House_Model_World,_now_closed_-_geograph.org.uk_-_3353857.jpg",
+        "credit": "Jo Turner",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Russborough House Model World, now closed - geograph.org.uk - 3353857.jpg"
+      },
+      {
+        "pageid": 116271300,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Model_World%2C_now_closed_-_geograph.org.uk_-_3353861.jpg/1280px-Model_World%2C_now_closed_-_geograph.org.uk_-_3353861.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Model_World,_now_closed_-_geograph.org.uk_-_3353861.jpg",
+        "credit": "Jo Turner",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Model World, now closed - geograph.org.uk - 3353861.jpg"
+      },
+      {
+        "pageid": 116271386,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Monastic_settlement_Model_World%2C_now_closed_-_geograph.org.uk_-_3353871.jpg/1280px-Monastic_settlement_Model_World%2C_now_closed_-_geograph.org.uk_-_3353871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Monastic_settlement_Model_World,_now_closed_-_geograph.org.uk_-_3353871.jpg",
+        "credit": "Jo Turner",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Monastic settlement Model World, now closed - geograph.org.uk - 3353871.jpg"
+      },
+      {
+        "pageid": 116271445,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Crannogs_Model_World%2C_now_closed_-_geograph.org.uk_-_3353877.jpg/1280px-Crannogs_Model_World%2C_now_closed_-_geograph.org.uk_-_3353877.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Crannogs_Model_World,_now_closed_-_geograph.org.uk_-_3353877.jpg",
+        "credit": "Jo Turner",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Crannogs Model World, now closed - geograph.org.uk - 3353877.jpg"
+      }
+    ]
+  },
+  "bray wicklow ireland": {
+    "checked": "2026-12-15T01:38:03+00:00",
+    "results": []
   }
 }
