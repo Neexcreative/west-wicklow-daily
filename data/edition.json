@@ -10,10 +10,10 @@
   "edition": {
     "date_iso": "2026-12-16",
     "date_label": "Wednesday, December 16, 2026",
-    "updated": "02:19",
+    "updated": "17:14",
     "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-16T02:19:44+00:00",
+      "checked_at": "2026-12-16T17:14:31+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,92 +22,112 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 6.9,
+      "temp": 5.5,
       "condition": "cloudy",
       "text": "Cloudy",
       "is_day": false
     },
     "today": {
-      "high": 7.2,
-      "low": 4.7,
+      "high": 7.0,
+      "low": 4.9,
       "rain_chance": 99,
-      "gust_kmh": 34.2
+      "gust_kmh": 34.6
     },
     "next": [
       {
         "day": "Thu",
-        "high": 9.1,
-        "low": 4.9,
+        "high": 8.7,
+        "low": 5.0,
         "condition": "rain"
       },
       {
         "day": "Fri",
-        "high": 6.9,
-        "low": 4.0,
-        "condition": "drizzle"
+        "high": 8.8,
+        "low": 4.4,
+        "condition": "rain"
       },
       {
         "day": "Sat",
-        "high": 8.0,
-        "low": 3.4,
-        "condition": "rain"
+        "high": 8.8,
+        "low": 4.1,
+        "condition": "drizzle"
       },
       {
         "day": "Sun",
-        "high": 4.6,
-        "low": 0.3,
-        "condition": "rain"
+        "high": 5.5,
+        "low": 2.1,
+        "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c6",
-    "title": "New Public Transport Plan Brings Mixed Reaction Across County Wicklow",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-promised-improved-bus-routes-and-service-frequency-under-nta-plans/",
+    "candidate_id": "c1",
+    "title": "Baltinglass School Conditions Raised In Dáil",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/dail-hears-teachers-working-in-corridors-at-overcrowded-baltinglass-school/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-14T19:14+00:00",
-    "date_label": "14 Dec",
-    "kicker": "Transport",
-    "summary": "A nationwide rollout of public transport services includes the long-awaited 199 bus between Roundwood and Bray. Local politicians have given a mixed reaction, pointing to past delays and ongoing issues affecting commuters in West Wicklow.",
+    "date_iso": "2026-12-16T07:55+00:00",
+    "date_label": "16 Dec",
+    "kicker": "West Wicklow",
+    "summary": "Teachers at Scoil Naomh Iósaf in Baltinglass are working in corridors, while an autism class uses a former store room. Local TD Edward Timmins told the Dáil that accommodation remains completely inadequate with no clear start date for works.",
     "image": {
-      "query": "Roundwood County Wicklow",
-      "alt": "Rural Wicklow landscape near Roundwood",
+      "query": "Wicklow Mountains",
+      "alt": "Scenic view of County Wicklow landscape",
       "illustration": "rural",
-      "photo": "commons-126052160.jpg",
-      "credit": "P L Chadwick",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Byrne_%5E_Woods_(1),_Main_Street,_Roundwood,_Co._Wicklow_-_geograph.org.uk_-_4060954.jpg"
+      "photo": "commons-15814846.jpg",
+      "credit": "Joe King",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
     },
     "ai": true
   },
   "lead_second": {
     "candidate_id": "c4",
-    "title": "Burglaries Fall Across North Wicklow While Drug Detections Rise",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-15T10:22+00:00",
-    "date_label": "15 Dec",
-    "kicker": "Wicklow",
+    "title": "Small Craft Warning Issued For All Coasts",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-16T06:27+00:00",
+    "date_label": "16 Dec",
+    "kicker": "Weather",
     "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Scenic view of the Wicklow region",
-      "illustration": "rural"
+      "query": "Irish coastline",
+      "alt": "Cozy coastal sea view in Ireland",
+      "illustration": "flood"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c5",
-      "title": "Union Urges Shoppers To Show Respect To Wicklow Retail Workers",
+      "candidate_id": "c7",
+      "title": "North Wicklow Burglaries Fall By Over A Third",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-15T10:22+00:00",
+      "date_label": "15 Dec",
+      "kicker": "Garda",
+      "summary": "Figures from gardaí show burglaries in the Wicklow North area dropped by 32% over the first nine months of the year. Reductions were also recorded in bicycle thefts and personal robberies.",
+      "image": {
+        "query": "Wicklow village",
+        "alt": "Traditional Irish village streetscape",
+        "illustration": "rural",
+        "photo": "commons-22313758.jpg",
+        "credit": "J.-H. Janßen",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Glenealo_Valley_Miners_Village_01.JPG"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c8",
+      "title": "Union Urges Shoppers To Respect Wicklow Staff",
       "url": "https://www.eastcoast.fm/news/wicklow-news/mandate-urges-wicklow-shoppers-to-show-retail-and-hospitality-workers-respect-this-christmas/",
       "source": "East Coast FM",
       "date_iso": "2026-12-15T07:41+00:00",
       "date_label": "15 Dec",
       "kicker": "Community",
-      "summary": "Mandate Trade Union is calling for kindness towards retail and hospitality staff this Christmas amid reports of escalating verbal abuse and physical threats. Officials say workers standing behind tills are facing an increasingly difficult festive season.",
+      "summary": "Mandate Trade Union is calling for kindness towards retail and hospitality workers this Christmas amid rising abuse. A national survey indicated that nearly two-thirds of members have experienced verbal abuse.",
       "image": {
         "query": "Bray County Wicklow",
-        "alt": "High street in County Wicklow",
+        "alt": "Town street view in County Wicklow",
         "illustration": "xmas",
         "photo": "commons-82093899.jpg",
         "credit": "Kentiekem",
@@ -115,103 +135,79 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
       },
       "ai": true
-    },
-    {
-      "candidate_id": "c1",
-      "title": "Small Craft Warning Issued For All Irish Coasts",
-      "url": "https://www.met.ie/warnings",
-      "source": "Met Éireann",
-      "date_iso": "2026-12-15T22:10+00:00",
-      "date_label": "15 Dec",
-      "kicker": "Weather",
-      "summary": "Met Éireann has issued a small craft warning as southerly winds are expected to veer southwesterly and reach force 6 or higher around all coasts of Ireland.",
-      "image": {
-        "query": "Wicklow coastline",
-        "alt": "Rough seas along the Irish coast",
-        "illustration": "flood",
-        "photo": "commons-115362016.jpg",
-        "credit": "William Murphy from Dublin, Ireland",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Day_I_Went_On_The_DART_To_Howth_(2123860156).jpg"
-      },
-      "ai": true
     }
   ],
   "feature": {
-    "candidate_id": "c2",
-    "title": "Gardaí in Wicklow investigating after Simon Harris’s office targeted by vandals over Triple Lock",
-    "url": "https://www.independent.ie/county/wicklow/gardai-in-wicklow-investigating-after-simon-harriss-office-targeted-by-vandals-over-triple-lock/a/166176461.html",
-    "source": "Irish Independent",
-    "date_iso": "2026-12-15T16:20+00:00",
-    "date_label": "15 Dec",
-    "kicker": "Wicklow",
-    "summary": "",
+    "candidate_id": "c9",
+    "title": "New Public Transport Plan For Wicklow",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-promised-improved-bus-routes-and-service-frequency-under-nta-plans/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-14T19:14+00:00",
+    "date_label": "14 Dec",
+    "kicker": "Transport",
+    "summary": "The National Transport Authority has announced new and enhanced services for County Wicklow, including the 199 bus between Roundwood and Bray. While local representatives welcomed the improvements, opposition politicians raised concerns over previous delays.",
     "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Photo related to: Gardaí in Wicklow investigating after Simon Harris’s office targeted by vandals over Triple Lock",
-      "illustration": "rural",
-      "photo": "commons-15814846.jpg",
-      "credit": "Joe King",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
+      "query": "Roundwood Wicklow",
+      "alt": "Rural Wicklow village setting",
+      "illustration": "rural"
     },
-    "ai": false
+    "ai": true
   },
   "pair": [
     {
-      "candidate_id": "c8",
-      "title": "Bray Boxing Legend Katie Taylor Receives BBC Lifetime Achievement Award",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/brays-katie-taylor-to-receive-bbc-lifetime-achievement-award/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-11T06:40+00:00",
-      "date_label": "11 Dec",
-      "kicker": "Sport",
-      "summary": "Bray's undisputed champion is being honoured at the BBC Sports Personality of the Year ceremony following her retirement from boxing earlier this year. Tributes from across the sporting world praised her immense impact on the sport and her trailblazing career.",
+      "candidate_id": "c2",
+      "title": "Singing Santas to carol through local pubs to raise funds for Wicklow Meals on Wheels",
+      "url": "https://www.independent.ie/county/wicklow/singing-santas-to-carol-through-local-pubs-to-raise-funds-for-wicklow-meals-on-wheels/a/166175003.html",
+      "source": "Irish Independent",
+      "date_iso": "2026-12-16T11:20+00:00",
+      "date_label": "16 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
       "image": {
-        "query": "Bray Head Wicklow",
-        "alt": "Coastal view near Bray",
-        "illustration": "aughrim",
-        "photo": "commons-15066745.jpg",
-        "credit": "Terence wiki",
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Singing Santas to carol through local pubs to raise funds for Wicklow Meals on Wheels",
+        "illustration": "rural",
+        "photo": "commons-15821874.jpg",
+        "credit": "Joe King",
         "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:DART_train_approaching_Bray_from_Bray_Head_Wicklow_Ireland_2010.jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
       },
-      "ai": true
+      "ai": false
     },
     {
-      "candidate_id": "c7",
-      "title": "Funding Secured For New Fassaroe Memorial Garden",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/fassaroe-estate-memorial-garden-confirmed-with-e750000-community-fund-nnounced/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-12T00:05+00:00",
-      "date_label": "12 Dec",
-      "kicker": "Housing",
-      "summary": "Wicklow County Council has secured funding from the Housing Finance Agency to create a memorial garden with seating in the Fassaroe estate in Bray. The project aims to improve the local public realm and boost community wellbeing.",
+      "candidate_id": "c3",
+      "title": "Dispute over crane in Wicklow nearing resolution as judge describes outstanding issues as ‘tiny’",
+      "url": "https://www.independent.ie/county/wicklow/dispute-over-crane-in-wicklow-nearing-resolution-as-judge-describes-outstanding-issues-as-tiny/a/166158370.html",
+      "source": "Irish Independent",
+      "date_iso": "2026-12-16T11:20+00:00",
+      "date_label": "16 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
       "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Residential area in Bray",
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Dispute over crane in Wicklow nearing resolution as judge describes outstanding issues as ‘tiny’",
         "illustration": "rural",
-        "photo": "commons-109389274.jpg",
-        "credit": "Christine Matthews",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Beach,_County_Wicklow,_Ireland_-_geograph.org.uk_-_2533873.jpg"
+        "photo": "commons-55066014.jpg",
+        "credit": "Magdalleny",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Ireland.jpg"
       },
-      "ai": true
+      "ai": false
     }
   ],
   "band_story": {
-    "candidate_id": "c3",
-    "title": "Judge warns Wicklow man who drove down wrong side of N11 while drunk after he drops appeal",
-    "url": "https://www.independent.ie/county/wicklow/judge-warns-wicklow-man-who-drove-down-wrong-side-of-n11-while-drunk-after-he-drops-appeal/a/165734961.html",
+    "candidate_id": "c5",
+    "title": "New Wicklow GP practice could serve 4,000 patients and help train future GPs nationally",
+    "url": "https://www.independent.ie/county/wicklow/new-wicklow-gp-practice-could-serve-4000-patients-and-help-train-future-gps-nationally/a/166112037.html",
     "source": "Irish Independent",
-    "date_iso": "2026-12-15T11:20+00:00",
-    "date_label": "15 Dec",
+    "date_iso": "2026-12-16T06:20+00:00",
+    "date_label": "16 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Photo related to: Judge warns Wicklow man who drove down wrong side of N11 while drunk after he drops appeal",
-      "illustration": "rural"
+      "alt": "Photo related to: New Wicklow GP practice could serve 4,000 patients and help train future GPs nationally",
+      "illustration": "flood"
     },
     "ai": false
   },
