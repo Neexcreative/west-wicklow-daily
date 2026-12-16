@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-15",
-    "date_label": "Tuesday, December 15, 2026",
-    "updated": "01:37",
-    "mode": "gemini (gemini-flash-latest)",
+    "date_iso": "2026-12-16",
+    "date_label": "Wednesday, December 16, 2026",
+    "updated": "02:19",
+    "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-15T01:38:04+00:00",
+      "checked_at": "2026-12-16T02:19:44+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,190 +22,198 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 8.5,
+      "temp": 6.9,
       "condition": "cloudy",
       "text": "Cloudy",
       "is_day": false
     },
     "today": {
-      "high": 11.1,
-      "low": 6.3,
-      "rain_chance": 98,
-      "gust_kmh": 37.1
+      "high": 7.2,
+      "low": 4.7,
+      "rain_chance": 99,
+      "gust_kmh": 34.2
     },
     "next": [
       {
-        "day": "Wed",
-        "high": 6.3,
-        "low": 4.6,
-        "condition": "drizzle"
-      },
-      {
         "day": "Thu",
-        "high": 8.7,
-        "low": 5.1,
+        "high": 9.1,
+        "low": 4.9,
         "condition": "rain"
       },
       {
         "day": "Fri",
-        "high": 5.9,
+        "high": 6.9,
         "low": 4.0,
         "condition": "drizzle"
       },
       {
         "day": "Sat",
-        "high": 5.9,
-        "low": 3.2,
-        "condition": "drizzle"
+        "high": 8.0,
+        "low": 3.4,
+        "condition": "rain"
+      },
+      {
+        "day": "Sun",
+        "high": 4.6,
+        "low": 0.3,
+        "condition": "rain"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c2",
-    "title": "Wicklow Bus Route Expansion Receives Mixed Reaction",
+    "candidate_id": "c6",
+    "title": "New Public Transport Plan Brings Mixed Reaction Across County Wicklow",
     "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-promised-improved-bus-routes-and-service-frequency-under-nta-plans/",
     "source": "East Coast FM",
     "date_iso": "2026-12-14T19:14+00:00",
     "date_label": "14 Dec",
-    "kicker": "West Wicklow",
-    "summary": "A planned nationwide roll-out of bus services includes the 199 between Roundwood and Bray, due to start in early 2027. Opposition politicians have warned that delays on the 133 and cancellations on the 132 route continue to leave West Wicklow commuters stranded.",
+    "kicker": "Transport",
+    "summary": "A nationwide rollout of public transport services includes the long-awaited 199 bus between Roundwood and Bray. Local politicians have given a mixed reaction, pointing to past delays and ongoing issues affecting commuters in West Wicklow.",
     "image": {
-      "query": "Roundwood Wicklow village",
-      "alt": "Street scene in Roundwood village, County Wicklow",
-      "illustration": "rural"
+      "query": "Roundwood County Wicklow",
+      "alt": "Rural Wicklow landscape near Roundwood",
+      "illustration": "rural",
+      "photo": "commons-126052160.jpg",
+      "credit": "P L Chadwick",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byrne_%5E_Woods_(1),_Main_Street,_Roundwood,_Co._Wicklow_-_geograph.org.uk_-_4060954.jpg"
     },
     "ai": true
   },
   "lead_second": {
     "candidate_id": "c4",
-    "title": "Katie Taylor Honoured With BBC Lifetime Achievement Award",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/brays-katie-taylor-to-receive-bbc-lifetime-achievement-award/",
+    "title": "Burglaries Fall Across North Wicklow While Drug Detections Rise",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-11T06:40+00:00",
-    "date_label": "11 Dec",
-    "kicker": "Sport",
+    "date_iso": "2026-12-15T10:22+00:00",
+    "date_label": "15 Dec",
+    "kicker": "Wicklow",
     "image": {
-      "query": "Bray Seafront Wicklow",
-      "alt": "Bray promenade and seafront in County Wicklow",
-      "illustration": "cliff"
+      "query": "Wicklow Mountains",
+      "alt": "Scenic view of the Wicklow region",
+      "illustration": "rural"
     },
     "ai": true
   },
   "rows": [
     {
-      "candidate_id": "c7",
-      "title": "Glendalough Festival Named European Live Event Of The Year",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklows-beyond-the-pale-named-european-live-event-of-the-year/",
+      "candidate_id": "c5",
+      "title": "Union Urges Shoppers To Show Respect To Wicklow Retail Workers",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/mandate-urges-wicklow-shoppers-to-show-retail-and-hospitality-workers-respect-this-christmas/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-09T09:50+00:00",
-      "date_label": "9 Dec",
+      "date_iso": "2026-12-15T07:41+00:00",
+      "date_label": "15 Dec",
       "kicker": "Community",
-      "summary": "Beyond the Pale, held on the Glendalough Estate, has claimed the European Live Event of the Year award in London. The festival returns in June 2027 with acts including Bonobo, Basement Jaxx, Leon Bridges, and Eve.",
+      "summary": "Mandate Trade Union is calling for kindness towards retail and hospitality staff this Christmas amid reports of escalating verbal abuse and physical threats. Officials say workers standing behind tills are facing an increasingly difficult festive season.",
       "image": {
-        "query": "Glendalough Estate Wicklow",
-        "alt": "The landscape of Glendalough Estate in County Wicklow",
-        "illustration": "glendalough"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c6",
-      "title": "Free Walk-In Vaccine Clinic In Newtownmountkennedy",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/free-walk-in-flu-clinic-in-newtownmountkennedy/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-10T18:36+00:00",
-      "date_label": "10 Dec",
-      "kicker": "Health",
-      "summary": "The HSE is holding a walk-in clinic at Kiladreenan in Newtownmountkennedy on 22 December for eligible adults and children. Free flu and Covid vaccinations will be administered without the need for an appointment.",
-      "image": {
-        "query": "Newtownmountkennedy Wicklow village",
-        "alt": "Newtownmountkennedy village in County Wicklow",
-        "illustration": "rural",
-        "photo": "commons-116271205.jpg",
-        "credit": "Jo Turner",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Victorian_age_Model_World,_now_closed_-_geograph.org.uk_-_3353837.jpg"
-      },
-      "ai": true
-    }
-  ],
-  "feature": {
-    "candidate_id": "c5",
-    "title": "Fibre Broadband Take-Up Lags Behind High County Coverage",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/half-of-wicklow-households-are-paying-for-internet-speed-they-dont-use/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-10T18:58+00:00",
-    "date_label": "10 Dec",
-    "kicker": "Community",
-    "summary": "Between 90% and 100% of premises across County Wicklow can now access fibre broadband, extending into the rural west of the county. However, ComReg figures show that only about half of local homes have switched to active fibre connections.",
-    "image": {
-      "query": "Wicklow Mountains landscape",
-      "alt": "Rural hills and scenery in County Wicklow",
-      "illustration": "rural",
-      "photo": "commons-2480777.jpg",
-      "credit": "Sarah777",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Military_Road_Laragh-Glenmalure.jpg"
-    },
-    "ai": true
-  },
-  "pair": [
-    {
-      "candidate_id": "c8",
-      "title": "Damien Dempsey Added To Summer Bray Concert Line-Up",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/under-the-giant-bray-festival-sees-damien-dempsey-join-headliners/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-09T08:23+00:00",
-      "date_label": "9 Dec",
-      "kicker": "Community",
-      "summary": "Wicklow County Council has approved the Under The Giant outdoor concert series at the Carlisle Grounds for August 2027. Damien Dempsey and Wicklow singer-songwriter Dave Lofts will perform on the final night.",
-      "image": {
-        "query": "Carlisle Grounds Bray",
-        "alt": "Carlisle Grounds sports ground in Bray",
-        "illustration": "cliff",
-        "photo": "commons-112236560.jpg",
-        "credit": "Florian Christoph",
-        "license": "CC BY 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Carlisle_Grounds,_Bray_Wanderers.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c3",
-      "title": "Funding Secured For Fassaroe Memorial Garden",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/fassaroe-estate-memorial-garden-confirmed-with-e750000-community-fund-nnounced/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-12T00:05+00:00",
-      "date_label": "12 Dec",
-      "kicker": "Council",
-      "summary": "Wicklow County Council has received funding from the Social Impact Fund to build a memorial garden with seating in Fassaroe. The project forms part of the wider Fassaroe Community Creative Green Spaces initiative.",
-      "image": {
-        "query": "Bray Wicklow Ireland",
-        "alt": "Residential area of Bray in County Wicklow",
-        "illustration": "rural",
+        "query": "Bray County Wicklow",
+        "alt": "High street in County Wicklow",
+        "illustration": "xmas",
         "photo": "commons-82093899.jpg",
         "credit": "Kentiekem",
         "license": "CC BY-SA 4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
       },
       "ai": true
+    },
+    {
+      "candidate_id": "c1",
+      "title": "Small Craft Warning Issued For All Irish Coasts",
+      "url": "https://www.met.ie/warnings",
+      "source": "Met Éireann",
+      "date_iso": "2026-12-15T22:10+00:00",
+      "date_label": "15 Dec",
+      "kicker": "Weather",
+      "summary": "Met Éireann has issued a small craft warning as southerly winds are expected to veer southwesterly and reach force 6 or higher around all coasts of Ireland.",
+      "image": {
+        "query": "Wicklow coastline",
+        "alt": "Rough seas along the Irish coast",
+        "illustration": "flood",
+        "photo": "commons-115362016.jpg",
+        "credit": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Day_I_Went_On_The_DART_To_Howth_(2123860156).jpg"
+      },
+      "ai": true
+    }
+  ],
+  "feature": {
+    "candidate_id": "c2",
+    "title": "Gardaí in Wicklow investigating after Simon Harris’s office targeted by vandals over Triple Lock",
+    "url": "https://www.independent.ie/county/wicklow/gardai-in-wicklow-investigating-after-simon-harriss-office-targeted-by-vandals-over-triple-lock/a/166176461.html",
+    "source": "Irish Independent",
+    "date_iso": "2026-12-15T16:20+00:00",
+    "date_label": "15 Dec",
+    "kicker": "Wicklow",
+    "summary": "",
+    "image": {
+      "query": "Wicklow Mountains",
+      "alt": "Photo related to: Gardaí in Wicklow investigating after Simon Harris’s office targeted by vandals over Triple Lock",
+      "illustration": "rural",
+      "photo": "commons-15814846.jpg",
+      "credit": "Joe King",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
+    },
+    "ai": false
+  },
+  "pair": [
+    {
+      "candidate_id": "c8",
+      "title": "Bray Boxing Legend Katie Taylor Receives BBC Lifetime Achievement Award",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/brays-katie-taylor-to-receive-bbc-lifetime-achievement-award/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-11T06:40+00:00",
+      "date_label": "11 Dec",
+      "kicker": "Sport",
+      "summary": "Bray's undisputed champion is being honoured at the BBC Sports Personality of the Year ceremony following her retirement from boxing earlier this year. Tributes from across the sporting world praised her immense impact on the sport and her trailblazing career.",
+      "image": {
+        "query": "Bray Head Wicklow",
+        "alt": "Coastal view near Bray",
+        "illustration": "aughrim",
+        "photo": "commons-15066745.jpg",
+        "credit": "Terence wiki",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DART_train_approaching_Bray_from_Bray_Head_Wicklow_Ireland_2010.jpg"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c7",
+      "title": "Funding Secured For New Fassaroe Memorial Garden",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/fassaroe-estate-memorial-garden-confirmed-with-e750000-community-fund-nnounced/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-12T00:05+00:00",
+      "date_label": "12 Dec",
+      "kicker": "Housing",
+      "summary": "Wicklow County Council has secured funding from the Housing Finance Agency to create a memorial garden with seating in the Fassaroe estate in Bray. The project aims to improve the local public realm and boost community wellbeing.",
+      "image": {
+        "query": "Bray County Wicklow",
+        "alt": "Residential area in Bray",
+        "illustration": "rural",
+        "photo": "commons-109389274.jpg",
+        "credit": "Christine Matthews",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Beach,_County_Wicklow,_Ireland_-_geograph.org.uk_-_2533873.jpg"
+      },
+      "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c1",
-    "title": "Met Éireann Issues Small Craft Marine Warning",
-    "url": "https://www.met.ie/warnings",
-    "source": "Met Éireann",
-    "date_iso": "2026-12-14T19:22+00:00",
-    "date_label": "14 Dec",
-    "kicker": "Weather",
-    "summary": "A marine warning has been issued covering waters from Belfast Lough to Wicklow Head and Mizen Head. South to south-westerly winds are expected to reach force 6 or higher.",
+    "candidate_id": "c3",
+    "title": "Judge warns Wicklow man who drove down wrong side of N11 while drunk after he drops appeal",
+    "url": "https://www.independent.ie/county/wicklow/judge-warns-wicklow-man-who-drove-down-wrong-side-of-n11-while-drunk-after-he-drops-appeal/a/165734961.html",
+    "source": "Irish Independent",
+    "date_iso": "2026-12-15T11:20+00:00",
+    "date_label": "15 Dec",
+    "kicker": "Wicklow",
+    "summary": "",
     "image": {
-      "query": "Wicklow Head lighthouse",
-      "alt": "Coastline and headland at Wicklow Head",
-      "illustration": "cliff"
+      "query": "Wicklow Mountains",
+      "alt": "Photo related to: Judge warns Wicklow man who drove down wrong side of N11 while drunk after he drops appeal",
+      "illustration": "rural"
     },
-    "ai": true
+    "ai": false
   },
   "travel_links": [
     {
