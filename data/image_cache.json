@@ -1781,5 +1781,50 @@
   "bray wicklow ireland": {
     "checked": "2026-12-15T01:38:03+00:00",
     "results": []
+  },
+  "baltinglass": {
+    "checked": "2026-12-17T13:02:47+00:00",
+    "results": [
+      {
+        "pageid": 115068768,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Baltinglass_Weaver%27s_Square_2016_09_15.jpg/1280px-Baltinglass_Weaver%27s_Square_2016_09_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass_Weaver%27s_Square_2016_09_15.jpg",
+        "credit": "Andreas F. Borchert",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Baltinglass Weaver's Square 2016 09 15.jpg"
+      },
+      {
+        "pageid": 101566826,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Baltinglass%2C_County_Wicklow_-_geograph.org.uk_-_1809423.jpg/1280px-Baltinglass%2C_County_Wicklow_-_geograph.org.uk_-_1809423.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass,_County_Wicklow_-_geograph.org.uk_-_1809423.jpg",
+        "credit": "Sarah777",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Baltinglass, County Wicklow - geograph.org.uk - 1809423.jpg"
+      },
+      {
+        "pageid": 110470053,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Baltinglass_Abbey.jpg/1280px-Baltinglass_Abbey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass_Abbey.jpg",
+        "credit": "Dedublinfan",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Baltinglass Abbey.jpg"
+      },
+      {
+        "pageid": 35126739,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Baltinglass-abbey-3.jpg/1280px-Baltinglass-abbey-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass-abbey-3.jpg",
+        "credit": "Rob Hurson",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Baltinglass-abbey-3.jpg"
+      },
+      {
+        "pageid": 35126746,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Baltinglass-abbey-4.jpg/1280px-Baltinglass-abbey-4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass-abbey-4.jpg",
+        "credit": "Rob Hurson",
+        "license": "CC BY-SA 4.0",
+        "title": "File:Baltinglass-abbey-4.jpg"
+      }
+    ]
   }
 }
