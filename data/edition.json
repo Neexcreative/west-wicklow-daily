@@ -8,210 +8,212 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-17",
-    "date_label": "Thursday, December 17, 2026",
-    "updated": "13:02",
-    "mode": "fallback",
+    "date_iso": "2026-12-18",
+    "date_label": "Friday, December 18, 2026",
+    "updated": "12:44",
+    "mode": "gemini (gemini-flash-latest)",
     "validation": {
-      "checked_at": "2026-12-17T13:02:51+00:00",
+      "checked_at": "2026-12-18T12:44:38+00:00",
       "stories": 8,
-      "notes": []
+      "notes": [
+        "pair[1]: summary not confirmed by source (friday, saturday) -> summary removed"
+      ]
     }
   },
   "weather": {
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 8.0,
-      "condition": "drizzle",
-      "text": "Drizzle",
+      "temp": 6.7,
+      "condition": "cloudy",
+      "text": "Cloudy",
       "is_day": true
     },
     "today": {
-      "high": 9.0,
-      "low": 4.7,
+      "high": 8.6,
+      "low": 5.2,
       "rain_chance": 100,
-      "gust_kmh": 67.0
+      "gust_kmh": 67.3
     },
     "next": [
       {
-        "day": "Fri",
-        "high": 8.3,
-        "low": 4.8,
-        "condition": "drizzle"
-      },
-      {
         "day": "Sat",
-        "high": 8.4,
-        "low": 5.6,
+        "high": 8.6,
+        "low": 4.1,
         "condition": "rain"
       },
       {
         "day": "Sun",
-        "high": 5.6,
-        "low": -1.1,
+        "high": 6.5,
+        "low": 2.1,
         "condition": "rain"
       },
       {
         "day": "Mon",
-        "high": 7.3,
-        "low": -1.1,
-        "condition": "drizzle"
+        "high": 7.9,
+        "low": 2.8,
+        "condition": "rain"
+      },
+      {
+        "day": "Tue",
+        "high": 4.0,
+        "low": -0.6,
+        "condition": "cloudy"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c1",
-    "title": "Dáil Hears Teachers Working In Corridors At Overcrowded Baltinglass School",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/dail-hears-teachers-working-in-corridors-at-overcrowded-baltinglass-school/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-16T07:55+00:00",
-    "date_label": "16 Dec",
-    "kicker": "Top story",
-    "summary": "",
-    "image": {
-      "query": "Baltinglass",
-      "alt": "Photo related to: Dáil Hears Teachers Working In Corridors At Overcrowded Baltinglass School",
-      "illustration": "rural",
-      "photo": "commons-115068768.jpg",
-      "credit": "Andreas F. Borchert",
-      "license": "CC BY-SA 4.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Baltinglass_Weaver%27s_Square_2016_09_15.jpg"
-    },
-    "ai": false
-  },
-  "lead_second": {
-    "candidate_id": "c2",
-    "title": "Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/future-looks-brighter-for-bray-dealz-as-buyer-steps-in-for-parent-company-poundland/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-17T11:41+00:00",
-    "date_label": "17 Dec",
-    "kicker": "Wicklow",
-    "image": {
-      "query": "Bray",
-      "alt": "Photo related to: Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
-      "illustration": "rural"
-    },
-    "ai": false
-  },
-  "rows": [
-    {
-      "candidate_id": "c3",
-      "title": "Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/seagulls-promotion-plans-begin-in-athlone-as-bray-wanderers-2027-fixtures-revealed/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-17T09:06+00:00",
-      "date_label": "17 Dec",
-      "kicker": "Wicklow",
-      "summary": "",
-      "image": {
-        "query": "Bray",
-        "alt": "Photo related to: Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
-        "illustration": "cliff",
-        "photo": "commons-129350312.jpg",
-        "credit": "Des Blenkinsopp",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lake_near_Bray_-_geograph.org.uk_-_4495266.jpg"
-      },
-      "ai": false
-    },
-    {
-      "candidate_id": "c4",
-      "title": "Wicklow musician revives Christmas song performed on ‘Live at 3’ in the 1980s",
-      "url": "https://www.independent.ie/county/wicklow/wicklow-musician-revives-christmas-song-performed-on-live-at-3-in-the-1980s/a/165548829.html",
-      "source": "Irish Independent",
-      "date_iso": "2026-12-17T05:30+00:00",
-      "date_label": "17 Dec",
-      "kicker": "Wicklow",
-      "summary": "",
-      "image": {
-        "query": "Wicklow Mountains",
-        "alt": "Photo related to: Wicklow musician revives Christmas song performed on ‘Live at 3’ in the 1980s",
-        "illustration": "xmas",
-        "photo": "commons-15814846.jpg",
-        "credit": "Joe King",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
-      },
-      "ai": false
-    }
-  ],
-  "feature": {
     "candidate_id": "c5",
-    "title": "Wicklow Urged To Look Out For Older Neighbours this Christmas",
+    "title": "Appeal for Wicklow Residents to Support Older Neighbours This Christmas",
     "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-urged-to-look-out-for-older-neighbours-this-christmas/",
     "source": "East Coast FM",
     "date_iso": "2026-12-16T19:49+00:00",
     "date_label": "16 Dec",
-    "kicker": "Wicklow",
-    "summary": "",
+    "kicker": "Community",
+    "summary": "Charity ALONE is encouraging people across Wicklow to look out for older relatives and neighbours over the festive season. The organisation highlighted rising demand for its visiting and telephone support services, particularly in rural parts of the county.",
     "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Photo related to: Wicklow Urged To Look Out For Older Neighbours this Christmas",
+      "query": "Blessington Wicklow Ireland",
+      "alt": "Street in Blessington County Wicklow",
       "illustration": "xmas",
-      "photo": "commons-15821874.jpg",
-      "credit": "Joe King",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
+      "photo": "commons-129085112.jpg",
+      "credit": "Ridiculopathy",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Weighbridge_outside_the_(old)_Market_House,_Blessington,_Co._Wicklow,_Ireland.jpg"
     },
-    "ai": false
+    "ai": true
   },
-  "pair": [
+  "lead_second": {
+    "candidate_id": "c3",
+    "title": "Rescue Deal Agreed for Dealz and Parent Company Poundland",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/future-looks-brighter-for-bray-dealz-as-buyer-steps-in-for-parent-company-poundland/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-17T11:41+00:00",
+    "date_label": "17 Dec",
+    "kicker": "Business",
+    "image": {
+      "query": "Bray Main Street Wicklow",
+      "alt": "Main shopping street in Bray County Wicklow",
+      "illustration": "rural"
+    },
+    "ai": true
+  },
+  "rows": [
+    {
+      "candidate_id": "c8",
+      "title": "Burglaries Fall by Almost a Third in North Wicklow",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-15T10:22+00:00",
+      "date_label": "15 Dec",
+      "kicker": "Garda",
+      "summary": "Garda figures for the first nine months of the year show a 32 percent drop in burglaries across the Wicklow North district. Significant reductions were also recorded for bike thefts and robberies from the person.",
+      "image": {
+        "query": "Bray town hall Wicklow",
+        "alt": "Civic building in North Wicklow",
+        "illustration": "rural",
+        "photo": "commons-3912477.jpg",
+        "credit": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray,_County_Wicklow,_Ireland_(1424638165).jpg"
+      },
+      "ai": true
+    },
     {
       "candidate_id": "c6",
-      "title": "Two People Taken To Hospital After Car Overturns in Bray",
+      "title": "Two People Hospitalised Following Single-Vehicle Crash in Bray",
       "url": "https://www.eastcoast.fm/news/wicklow-news/two-people-taken-to-hospital-after-car-overturns-in-bray/",
       "source": "East Coast FM",
       "date_iso": "2026-12-16T18:43+00:00",
       "date_label": "16 Dec",
-      "kicker": "Wicklow",
-      "summary": "",
+      "kicker": "Garda",
+      "summary": "Two people were taken to hospital after a car struck a barrier and overturned at Pinewood Close in Bray. Fire crews from Bray and Greystones attended the scene alongside ambulance personnel.",
       "image": {
-        "query": "Bray",
-        "alt": "Photo related to: Two People Taken To Hospital After Car Overturns in Bray",
-        "illustration": "rural",
-        "photo": "commons-113274359.jpg",
-        "credit": "Steve Daniels",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Lake_-_geograph.org.uk_-_2868218.jpg"
+        "query": "Bray Head Wicklow",
+        "alt": "Coastal headland near Bray",
+        "illustration": "cliff",
+        "photo": "commons-15066745.jpg",
+        "credit": "Terence wiki",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DART_train_approaching_Bray_from_Bray_Head_Wicklow_Ireland_2010.jpg"
       },
-      "ai": false
+      "ai": true
+    }
+  ],
+  "feature": {
+    "candidate_id": "c7",
+    "title": "Overcrowding at Baltinglass Primary School Raised in Dáil",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/dail-hears-teachers-working-in-corridors-at-overcrowded-baltinglass-school/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-16T07:55+00:00",
+    "date_label": "16 Dec",
+    "kicker": "West Wicklow",
+    "summary": "Scoil Naomh Iósaf in Baltinglass is facing severe space constraints, with teachers working in corridors and an autism class held in a former storeroom. Local TD Edward Timmins warned that delays to building works are leaving the school in completely inadequate accommodation.",
+    "image": {
+      "query": "Baltinglass Wicklow Ireland",
+      "alt": "View of Baltinglass in West Wicklow",
+      "illustration": "rural",
+      "photo": "commons-3247383.jpg",
+      "credit": "Sarah777",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BaltinglassSlaney4948.jpg"
+    },
+    "ai": true
+  },
+  "pair": [
+    {
+      "candidate_id": "c4",
+      "title": "Bray Wanderers to Open New Season Away to Athlone Town",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/seagulls-promotion-plans-begin-in-athlone-as-bray-wanderers-2027-fixtures-revealed/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-17T09:06+00:00",
+      "date_label": "17 Dec",
+      "kicker": "Sport",
+      "summary": "Bray Wanderers will begin their 2027 league campaign away to Athlone Town before welcoming Kerry to the Carlisle Grounds a week later. The upcoming First Division schedule features 18 home fixtures for supporters.",
+      "image": {
+        "query": "Carlisle Grounds Bray",
+        "alt": "Carlisle Grounds football stadium in Bray",
+        "illustration": "rural",
+        "photo": "commons-112236560.jpg",
+        "credit": "Florian Christoph",
+        "license": "CC BY 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Carlisle_Grounds,_Bray_Wanderers.jpg"
+      },
+      "ai": true
     },
     {
-      "candidate_id": "c7",
-      "title": "Small Craft warning for all coasts of Ireland",
+      "candidate_id": "c2",
+      "title": "Status Yellow Gale Warning Issued for All Irish Coasts",
       "url": "https://www.met.ie/warnings",
       "source": "Met Éireann",
-      "date_iso": "2026-12-16T06:27+00:00",
-      "date_label": "16 Dec",
-      "kicker": "Wicklow",
+      "date_iso": "2026-12-17T14:37+00:00",
+      "date_label": "17 Dec",
+      "kicker": "Weather",
       "summary": "",
       "image": {
-        "query": "Wicklow Mountains",
-        "alt": "Photo related to: Small Craft warning for all coasts of Ireland",
-        "illustration": "cliff",
-        "photo": "commons-55066014.jpg",
-        "credit": "Magdalleny",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Ireland.jpg"
+        "query": "Wicklow coastline sea",
+        "alt": "Rough sea along the Wicklow coast",
+        "illustration": "flood",
+        "photo": "commons-115362621.jpg",
+        "credit": "William Murphy from Dublin, Ireland",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Howth_(3013622165).jpg"
       },
-      "ai": false
+      "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c8",
-    "title": "Burglary Down By Almost A Third In North Wicklow Year-On-Year",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-15T10:22+00:00",
-    "date_label": "15 Dec",
+    "candidate_id": "c1",
+    "title": "What happened when we did the 12 dips of Christmas in one day along Wicklow’s rugged coastline",
+    "url": "https://www.independent.ie/county/wicklow/what-happened-when-we-did-the-12-dips-of-christmas-in-one-day-along-wicklows-rugged-coastline/a/165997847.html",
+    "source": "Irish Independent",
+    "date_iso": "2026-12-18T05:30+00:00",
+    "date_label": "18 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Photo related to: Burglary Down By Almost A Third In North Wicklow Year-On-Year",
-      "illustration": "rural"
+      "alt": "Photo related to: What happened when we did the 12 dips of Christmas in one day along Wicklow’s rugged coastline",
+      "illustration": "xmas"
     },
     "ai": false
   },
