@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-20",
-    "date_label": "Sunday, December 20, 2026",
-    "updated": "12:14",
-    "mode": "gemini (gemini-flash-lite-latest)",
+    "date_iso": "2026-12-21",
+    "date_label": "Monday, December 21, 2026",
+    "updated": "15:15",
+    "mode": "fallback",
     "validation": {
-      "checked_at": "2026-12-20T12:14:53+00:00",
+      "checked_at": "2026-12-21T15:15:37+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,198 +22,198 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 5.4,
+      "temp": 4.8,
       "condition": "partly_cloudy",
       "text": "Partly cloudy",
       "is_day": true
     },
     "today": {
-      "high": 6.9,
-      "low": 0.1,
+      "high": 7.6,
+      "low": 1.3,
       "rain_chance": 100,
-      "gust_kmh": 68.0
+      "gust_kmh": 46.8
     },
     "next": [
       {
-        "day": "Mon",
-        "high": 7.6,
-        "low": 0.6,
-        "condition": "rain"
-      },
-      {
         "day": "Tue",
-        "high": 7.4,
-        "low": 1.5,
+        "high": 7.5,
+        "low": 1.8,
         "condition": "drizzle"
       },
       {
         "day": "Wed",
-        "high": 11.0,
-        "low": 7.4,
+        "high": 10.2,
+        "low": 7.1,
         "condition": "drizzle"
       },
       {
         "day": "Thu",
-        "high": 12.2,
-        "low": 9.1,
+        "high": 12.6,
+        "low": 8.5,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Fri",
+        "high": 10.3,
+        "low": 6.9,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c6",
-    "title": "Baltinglass School Conditions Raised In The Dáil",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/dail-hears-teachers-working-in-corridors-at-overcrowded-baltinglass-school/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-16T07:55+00:00",
-    "date_label": "16 Dec",
-    "kicker": "Education",
-    "summary": "Teachers at Scoil Naomh Iósaf are working in corridors while an autism class uses a former store room. Local TD Edward Timmins highlighted the inadequate conditions, noting that five special education teachers lack proper rooms.",
-    "image": {
-      "query": "Baltinglass County Wicklow",
-      "alt": "Baltinglass town view in County Wicklow",
-      "illustration": "rural",
-      "photo": "commons-3247383.jpg",
-      "credit": "Sarah777",
-      "license": "Public domain",
-      "source_url": "https://commons.wikimedia.org/wiki/File:BaltinglassSlaney4948.jpg"
-    },
-    "ai": true
-  },
-  "lead_second": {
     "candidate_id": "c1",
-    "title": "Small Craft Warning Issued For Irish Coasts",
-    "url": "https://www.met.ie/warnings",
-    "source": "Met Éireann",
-    "date_iso": "2026-12-18T03:37+00:00",
-    "date_label": "18 Dec",
-    "kicker": "Weather",
-    "image": {
-      "query": "Wicklow coastline",
-      "alt": "Coasting view in County Wicklow",
-      "illustration": "rural"
-    },
-    "ai": true
-  },
-  "rows": [
-    {
-      "candidate_id": "c4",
-      "title": "Appeal To Check On Older Neighbours In Wicklow",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-urged-to-look-out-for-older-neighbours-this-christmas/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-16T19:49+00:00",
-      "date_label": "16 Dec",
-      "kicker": "Community",
-      "summary": "ALONE is urging people to look out for older neighbours and relatives this Christmas amid rising demand for support in the county. The charity notes that about half of older people coming to them report feeling lonely, with rural areas experiencing higher demand.",
-      "image": {
-        "query": "Wicklow Mountains rural cottage",
-        "alt": "Rural Wicklow landscape",
-        "illustration": "rural",
-        "photo": "commons-15814846.jpg",
-        "credit": "Joe King",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c2",
-      "title": "Bray Dealz Set For New Owner After Rescue Deal",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/future-looks-brighter-for-bray-dealz-as-buyer-steps-in-for-parent-company-poundland/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-17T11:41+00:00",
-      "date_label": "17 Dec",
-      "kicker": "Business",
-      "summary": "The Dealz store on Florence Road in Bray is expected to remain open after a rescue deal was agreed for parent company Poundland. Property investor Salim Patel is buying the business out of administration.",
-      "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Main street in Bray town",
-        "illustration": "rural",
-        "photo": "commons-82093899.jpg",
-        "credit": "Kentiekem",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dawn_in_Bray,_Co.Wicklow.jpg"
-      },
-      "ai": true
-    }
-  ],
-  "feature": {
-    "candidate_id": "c7",
-    "title": "Burglary Down By Almost A Third In North Wicklow Year-On-Year",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/burglary-down-by-almost-a-third-in-north-wicklow-year-on-year/",
+    "title": "Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/report-shows-climate-change-directly-linked-to-wicklows-storm-chandra-flooding/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-15T10:22+00:00",
-    "date_label": "15 Dec",
-    "kicker": "Wicklow",
+    "date_iso": "2026-12-21T10:07+00:00",
+    "date_label": "21 Dec",
+    "kicker": "Top story",
     "summary": "",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Photo related to: Burglary Down By Almost A Third In North Wicklow Year-On-Year",
-      "illustration": "rural",
-      "photo": "commons-15821874.jpg",
+      "alt": "Photo related to: Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
+      "illustration": "flood",
+      "photo": "commons-15814846.jpg",
       "credit": "Joe King",
       "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
+    },
+    "ai": false
+  },
+  "lead_second": {
+    "candidate_id": "c2",
+    "title": "New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/new-community-space-for-arklow-as-council-snaps-up-former-butchers-shop/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-21T06:36+00:00",
+    "date_label": "21 Dec",
+    "kicker": "Wicklow",
+    "image": {
+      "query": "Arklow",
+      "alt": "Photo related to: New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
+      "illustration": "rural"
+    },
+    "ai": false
+  },
+  "rows": [
+    {
+      "candidate_id": "c3",
+      "title": "Wicklow family faces homelessness despite finding home they like and can afford",
+      "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/21/it-would-have-saved-us-family-faces-homelessness-after-christmas-despite-finding-home-they-can-afford/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-21T06:00+00:00",
+      "date_label": "21 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
+      "image": {
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Wicklow family faces homelessness despite finding home they like and can afford",
+        "illustration": "rural",
+        "photo": "commons-15821874.jpg",
+        "credit": "Joe King",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
+      },
+      "ai": false
+    },
+    {
+      "candidate_id": "c4",
+      "title": "Small Craft warning for all coasts of Ireland",
+      "url": "https://www.met.ie/warnings",
+      "source": "Met Éireann",
+      "date_iso": "2026-12-20T06:47+00:00",
+      "date_label": "20 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
+      "image": {
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Small Craft warning for all coasts of Ireland",
+        "illustration": "cliff",
+        "photo": "commons-55066014.jpg",
+        "credit": "Magdalleny",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Ireland.jpg"
+      },
+      "ai": false
+    }
+  ],
+  "feature": {
+    "candidate_id": "c5",
+    "title": "Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/future-looks-brighter-for-bray-dealz-as-buyer-steps-in-for-parent-company-poundland/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-17T11:41+00:00",
+    "date_label": "17 Dec",
+    "kicker": "Wicklow",
+    "summary": "",
+    "image": {
+      "query": "Bray",
+      "alt": "Photo related to: Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
+      "illustration": "rural",
+      "photo": "commons-129350312.jpg",
+      "credit": "Des Blenkinsopp",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lake_near_Bray_-_geograph.org.uk_-_4495266.jpg"
     },
     "ai": false
   },
   "pair": [
     {
-      "candidate_id": "c5",
-      "title": "Two Taken To Hospital After Bray Crash",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/two-people-taken-to-hospital-after-car-overturns-in-bray/",
-      "source": "East Coast FM",
-      "date_iso": "2026-12-16T18:43+00:00",
-      "date_label": "16 Dec",
-      "kicker": "Garda",
-      "summary": "Two people were taken to hospital after a car struck a barrier and overturned on Pinewood Close off Boghall Road in Bray. Emergency services attended the scene while the vehicle came to rest beside a footpath.",
-      "image": {
-        "query": "Bray County Wicklow",
-        "alt": "Street view in Bray",
-        "illustration": "rural",
-        "photo": "commons-109389274.jpg",
-        "credit": "Christine Matthews",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Beach,_County_Wicklow,_Ireland_-_geograph.org.uk_-_2533873.jpg"
-      },
-      "ai": true
-    },
-    {
-      "candidate_id": "c3",
-      "title": "Bray Wanderers Reveal 2027 First Division Fixtures",
+      "candidate_id": "c6",
+      "title": "Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
       "url": "https://www.eastcoast.fm/news/wicklow-news/seagulls-promotion-plans-begin-in-athlone-as-bray-wanderers-2027-fixtures-revealed/",
       "source": "East Coast FM",
       "date_iso": "2026-12-17T09:06+00:00",
       "date_label": "17 Dec",
-      "kicker": "Sport",
-      "summary": "Bray Wanderers will begin their 2027 campaign away to Athlone Town on Friday 5 February. Paul Heffernan's side face a 36-game programme with 18 home league matches at the Carlisle Grounds.",
+      "kicker": "Wicklow",
+      "summary": "",
       "image": {
-        "query": "Carlisle Grounds Bray",
-        "alt": "Football stadium view",
-        "illustration": "rural",
-        "photo": "commons-112236560.jpg",
-        "credit": "Florian Christoph",
-        "license": "CC BY 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Carlisle_Grounds,_Bray_Wanderers.jpg"
+        "query": "Bray",
+        "alt": "Photo related to: Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
+        "illustration": "cliff",
+        "photo": "commons-113274359.jpg",
+        "credit": "Steve Daniels",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Lake_-_geograph.org.uk_-_2868218.jpg"
       },
-      "ai": true
+      "ai": false
+    },
+    {
+      "candidate_id": "c7",
+      "title": "Wicklow Urged To Look Out For Older Neighbours this Christmas",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-urged-to-look-out-for-older-neighbours-this-christmas/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-16T19:49+00:00",
+      "date_label": "16 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
+      "image": {
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Wicklow Urged To Look Out For Older Neighbours this Christmas",
+        "illustration": "xmas",
+        "photo": "commons-92766203.jpg",
+        "credit": "Karie Kuiper",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park.jpg"
+      },
+      "ai": false
     }
   ],
   "band_story": {
     "candidate_id": "c8",
-    "title": "Union Calls For Respect For Wicklow Retail Workers",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/mandate-urges-wicklow-shoppers-to-show-retail-and-hospitality-workers-respect-this-christmas/",
+    "title": "Two People Taken To Hospital After Car Overturns in Bray",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/two-people-taken-to-hospital-after-car-overturns-in-bray/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-15T07:41+00:00",
-    "date_label": "15 Dec",
-    "kicker": "Community",
-    "summary": "Mandate Trade Union is asking shoppers in Wicklow to show kindness to retail and hospitality staff this Christmas. The union warns that staff abuse has worsened, moving from rudeness to threats and physical violence.",
+    "date_iso": "2026-12-16T18:43+00:00",
+    "date_label": "16 Dec",
+    "kicker": "Wicklow",
+    "summary": "",
     "image": {
-      "query": "Wicklow shopping street",
-      "alt": "Busy shopping street in Wicklow",
+      "query": "Bray",
+      "alt": "Photo related to: Two People Taken To Hospital After Car Overturns in Bray",
       "illustration": "rural"
     },
-    "ai": true
+    "ai": false
   },
   "travel_links": [
     {
