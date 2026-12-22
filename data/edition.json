@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-21",
-    "date_label": "Monday, December 21, 2026",
-    "updated": "15:15",
+    "date_iso": "2026-12-22",
+    "date_label": "Tuesday, December 22, 2026",
+    "updated": "13:58",
     "mode": "fallback",
     "validation": {
-      "checked_at": "2026-12-21T15:15:37+00:00",
+      "checked_at": "2026-12-22T13:58:58+00:00",
       "stories": 8,
       "notes": []
     }
@@ -22,75 +22,75 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 4.8,
-      "condition": "partly_cloudy",
-      "text": "Partly cloudy",
+      "temp": 4.6,
+      "condition": "cloudy",
+      "text": "Cloudy",
       "is_day": true
     },
     "today": {
-      "high": 7.6,
-      "low": 1.3,
-      "rain_chance": 100,
-      "gust_kmh": 46.8
+      "high": 7.4,
+      "low": 2.0,
+      "rain_chance": 86,
+      "gust_kmh": 55.1
     },
     "next": [
       {
-        "day": "Tue",
-        "high": 7.5,
-        "low": 1.8,
-        "condition": "drizzle"
-      },
-      {
         "day": "Wed",
-        "high": 10.2,
-        "low": 7.1,
+        "high": 10.5,
+        "low": 6.9,
         "condition": "drizzle"
       },
       {
         "day": "Thu",
-        "high": 12.6,
-        "low": 8.5,
+        "high": 12.2,
+        "low": 8.2,
         "condition": "drizzle"
       },
       {
         "day": "Fri",
-        "high": 10.3,
-        "low": 6.9,
+        "high": 12.2,
+        "low": 8.4,
         "condition": "drizzle"
+      },
+      {
+        "day": "Sat",
+        "high": 10.2,
+        "low": 3.3,
+        "condition": "rain"
       }
     ]
   },
   "lead": {
     "candidate_id": "c1",
-    "title": "Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/report-shows-climate-change-directly-linked-to-wicklows-storm-chandra-flooding/",
+    "title": "Wicklow Festive Swimmers Urged To Put Safety First In Christmas Dips this Year",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-festive-swimmers-urged-to-put-safety-first-in-christmas-dips-this-year/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-21T10:07+00:00",
-    "date_label": "21 Dec",
+    "date_iso": "2026-12-22T07:54+00:00",
+    "date_label": "22 Dec",
     "kicker": "Top story",
     "summary": "",
     "image": {
-      "query": "Wicklow Mountains",
-      "alt": "Photo related to: Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
-      "illustration": "flood",
-      "photo": "commons-15814846.jpg",
-      "credit": "Joe King",
-      "license": "CC BY-SA 3.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
+      "query": "Greystones",
+      "alt": "Photo related to: Wicklow Festive Swimmers Urged To Put Safety First In Christmas Dips this Year",
+      "illustration": "xmas",
+      "photo": "commons-101592510.jpg",
+      "credit": "Sarah777",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Church_Road,_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811087.jpg"
     },
     "ai": false
   },
   "lead_second": {
     "candidate_id": "c2",
-    "title": "New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/new-community-space-for-arklow-as-council-snaps-up-former-butchers-shop/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-21T06:36+00:00",
-    "date_label": "21 Dec",
+    "title": "‘Families are travelling to Waterford and Longford to see a GP’ as new Wicklow practice opens amid shortage",
+    "url": "https://www.independent.ie/county/wicklow/families-are-travelling-to-waterford-and-longford-to-see-a-gp-as-new-wicklow-practice-opens-amid-shortage/a/166262408.html",
+    "source": "Irish Independent",
+    "date_iso": "2026-12-22T06:20+00:00",
+    "date_label": "22 Dec",
     "kicker": "Wicklow",
     "image": {
-      "query": "Arklow",
-      "alt": "Photo related to: New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
+      "query": "Wicklow Mountains",
+      "alt": "Photo related to: ‘Families are travelling to Waterford and Longford to see a GP’ as new Wicklow practice opens amid shortage",
       "illustration": "rural"
     },
     "ai": false
@@ -98,16 +98,36 @@
   "rows": [
     {
       "candidate_id": "c3",
-      "title": "Wicklow family faces homelessness despite finding home they like and can afford",
-      "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/21/it-would-have-saved-us-family-faces-homelessness-after-christmas-despite-finding-home-they-can-afford/",
-      "source": "The Irish Times",
-      "date_iso": "2026-12-21T06:00+00:00",
+      "title": "Wicklow couple face repossession over mortgage dispute linked to €1.1m housing development",
+      "url": "https://www.independent.ie/county/wicklow/wicklow-couple-face-repossession-over-mortgage-dispute-linked-to-1.1m-housing-development/a/166278838.html",
+      "source": "Irish Independent",
+      "date_iso": "2026-12-22T05:30+00:00",
+      "date_label": "22 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
+      "image": {
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Wicklow couple face repossession over mortgage dispute linked to €1.1m housing development",
+        "illustration": "rural",
+        "photo": "commons-15814846.jpg",
+        "credit": "Joe King",
+        "license": "CC BY-SA 3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
+      },
+      "ai": false
+    },
+    {
+      "candidate_id": "c4",
+      "title": "Wicklow TD Reveals Scammers Used His WhatsApp To Seek Money",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-td-reveals-scammers-used-his-whatsapp-to-seek-money/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-21T19:11+00:00",
       "date_label": "21 Dec",
       "kicker": "Wicklow",
       "summary": "",
       "image": {
         "query": "Wicklow Mountains",
-        "alt": "Photo related to: Wicklow family faces homelessness despite finding home they like and can afford",
+        "alt": "Photo related to: Wicklow TD Reveals Scammers Used His WhatsApp To Seek Money",
         "illustration": "rural",
         "photo": "commons-15821874.jpg",
         "credit": "Joe King",
@@ -115,103 +135,83 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Information_Office.jpg"
       },
       "ai": false
-    },
-    {
-      "candidate_id": "c4",
-      "title": "Small Craft warning for all coasts of Ireland",
-      "url": "https://www.met.ie/warnings",
-      "source": "Met Éireann",
-      "date_iso": "2026-12-20T06:47+00:00",
-      "date_label": "20 Dec",
-      "kicker": "Wicklow",
-      "summary": "",
-      "image": {
-        "query": "Wicklow Mountains",
-        "alt": "Photo related to: Small Craft warning for all coasts of Ireland",
-        "illustration": "cliff",
-        "photo": "commons-55066014.jpg",
-        "credit": "Magdalleny",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Ireland.jpg"
-      },
-      "ai": false
     }
   ],
   "feature": {
     "candidate_id": "c5",
-    "title": "Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/future-looks-brighter-for-bray-dealz-as-buyer-steps-in-for-parent-company-poundland/",
+    "title": "€9 million Funding for Active Travel and Greenways in Co. Wicklow",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/e9-million-funding-for-active-travel-and-greenways-in-co-wicklow/",
     "source": "East Coast FM",
-    "date_iso": "2026-12-17T11:41+00:00",
-    "date_label": "17 Dec",
+    "date_iso": "2026-12-21T19:00+00:00",
+    "date_label": "21 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
-      "query": "Bray",
-      "alt": "Photo related to: Future Looks Brighter For Bray Dealz As Buyer Steps In For Parent Company Poundland",
+      "query": "Arklow",
+      "alt": "Photo related to: €9 million Funding for Active Travel and Greenways in Co. Wicklow",
       "illustration": "rural",
-      "photo": "commons-129350312.jpg",
-      "credit": "Des Blenkinsopp",
+      "photo": "commons-151179051.jpg",
+      "credit": "Garry Dickinson",
       "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Lake_near_Bray_-_geograph.org.uk_-_4495266.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arklow_Castle_Wall,_Arklow,_Wicklow_-_geograph.org.uk_-_6547578.jpg"
     },
     "ai": false
   },
   "pair": [
     {
       "candidate_id": "c6",
-      "title": "Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/seagulls-promotion-plans-begin-in-athlone-as-bray-wanderers-2027-fixtures-revealed/",
+      "title": "Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/report-shows-climate-change-directly-linked-to-wicklows-storm-chandra-flooding/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-17T09:06+00:00",
-      "date_label": "17 Dec",
+      "date_iso": "2026-12-21T10:07+00:00",
+      "date_label": "21 Dec",
       "kicker": "Wicklow",
       "summary": "",
       "image": {
-        "query": "Bray",
-        "alt": "Photo related to: Seagulls’ Promotion Plans Begin In Athlone As Bray Wanderers’ 2027 Fixtures Revealed",
-        "illustration": "cliff",
-        "photo": "commons-113274359.jpg",
-        "credit": "Steve Daniels",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray_Lake_-_geograph.org.uk_-_2868218.jpg"
+        "query": "Wicklow Mountains",
+        "alt": "Photo related to: Report Shows Climate Change Directly Linked To Wicklow's Storm Chandra Flooding",
+        "illustration": "flood",
+        "photo": "commons-55066014.jpg",
+        "credit": "Magdalleny",
+        "license": "CC BY-SA 4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park_Ireland.jpg"
       },
       "ai": false
     },
     {
       "candidate_id": "c7",
-      "title": "Wicklow Urged To Look Out For Older Neighbours this Christmas",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-urged-to-look-out-for-older-neighbours-this-christmas/",
+      "title": "New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/new-community-space-for-arklow-as-council-snaps-up-former-butchers-shop/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-16T19:49+00:00",
-      "date_label": "16 Dec",
+      "date_iso": "2026-12-21T06:36+00:00",
+      "date_label": "21 Dec",
       "kicker": "Wicklow",
       "summary": "",
       "image": {
-        "query": "Wicklow Mountains",
-        "alt": "Photo related to: Wicklow Urged To Look Out For Older Neighbours this Christmas",
-        "illustration": "xmas",
-        "photo": "commons-92766203.jpg",
-        "credit": "Karie Kuiper",
-        "license": "CC BY-SA 4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Wicklow_Mountains_National_Park.jpg"
+        "query": "Arklow",
+        "alt": "Photo related to: New Community Space For Arklow As Council Snaps Up Former Butcher's Shop",
+        "illustration": "rural",
+        "photo": "commons-115850447.jpg",
+        "credit": "Robin Parkes",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:22346_leaving_Arklow_for_Rosslare_-_geograph.org.uk_-_3277847.jpg"
       },
       "ai": false
     }
   ],
   "band_story": {
     "candidate_id": "c8",
-    "title": "Two People Taken To Hospital After Car Overturns in Bray",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/two-people-taken-to-hospital-after-car-overturns-in-bray/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-16T18:43+00:00",
-    "date_label": "16 Dec",
+    "title": "Small Craft warning for all coasts of Ireland",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-21T06:25+00:00",
+    "date_label": "21 Dec",
     "kicker": "Wicklow",
     "summary": "",
     "image": {
-      "query": "Bray",
-      "alt": "Photo related to: Two People Taken To Hospital After Car Overturns in Bray",
-      "illustration": "rural"
+      "query": "Wicklow Mountains",
+      "alt": "Photo related to: Small Craft warning for all coasts of Ireland",
+      "illustration": "cliff"
     },
     "ai": false
   },
