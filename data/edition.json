@@ -8,17 +8,14 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-24",
-    "date_label": "Thursday, December 24, 2026",
-    "updated": "13:51",
-    "mode": "gemini (gemini-flash-latest)",
+    "date_iso": "2026-12-25",
+    "date_label": "Friday, December 25, 2026",
+    "updated": "13:45",
+    "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-24T13:51:50+00:00",
+      "checked_at": "2026-12-25T13:45:10+00:00",
       "stories": 8,
-      "notes": [
-        "lead: summary not confirmed by source (two) -> summary removed",
-        "rows[0]: headline not confirmed (thousand) -> original title"
-      ]
+      "notes": []
     }
   },
   "weather": {
@@ -31,171 +28,179 @@
       "is_day": true
     },
     "today": {
-      "high": 11.9,
-      "low": 8.0,
-      "rain_chance": 4,
-      "gust_kmh": 52.2
+      "high": 12.1,
+      "low": 10.6,
+      "rain_chance": 55,
+      "gust_kmh": 57.2
     },
     "next": [
       {
-        "day": "Fri",
-        "high": 11.9,
-        "low": 11.1,
-        "condition": "drizzle"
-      },
-      {
         "day": "Sat",
-        "high": 11.1,
-        "low": 2.7,
+        "high": 11.4,
+        "low": 2.9,
         "condition": "rain"
       },
       {
         "day": "Sun",
-        "high": 9.1,
-        "low": 2.7,
+        "high": 9.6,
+        "low": 2.9,
         "condition": "drizzle"
       },
       {
         "day": "Mon",
-        "high": 8.6,
-        "low": 5.3,
+        "high": 9.1,
+        "low": 5.6,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Tue",
+        "high": 6.5,
+        "low": 3.1,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c3",
-    "title": "River Lodge Asylum Site Costs Surpass Five Million Euro",
-    "url": "https://www.eastcoast.fm/news/wicklow-news/cost-of-failed-river-lodge-asylum-site-put-in-excess-of-e5-million/",
-    "source": "East Coast FM",
-    "date_iso": "2026-12-23T08:23+00:00",
-    "date_label": "23 Dec",
-    "kicker": "Top story",
-    "summary": "",
+    "candidate_id": "c1",
+    "title": "Small Craft Warning Issued For All Coasts Of Ireland",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-24T20:24+00:00",
+    "date_label": "24 Dec",
+    "kicker": "Weather",
+    "summary": "Met Éireann has issued a small craft warning for all Irish coasts. Southwest winds veering west will reach force 6 or higher at times.",
     "image": {
-      "query": "Newtownmountkennedy Wicklow",
-      "alt": "The village of Newtownmountkennedy in County Wicklow",
+      "query": "Wicklow coastline sea",
+      "alt": "Rough seas along the Irish coast",
       "illustration": "rural",
-      "photo": "commons-103842118.jpg",
-      "credit": "Sarah777",
+      "photo": "commons-115362621.jpg",
+      "credit": "William Murphy from Dublin, Ireland",
       "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_in_Newtownmountkennedy,_County_Wicklow_-_geograph.org.uk_-_1889145.jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:Howth_(3013622165).jpg"
     },
     "ai": true
   },
   "lead_second": {
-    "candidate_id": "c2",
-    "title": "Wicklow Teacher Celebrates Christmas After Surgery Funded By Huge Community Effort",
-    "url": "https://www.independent.ie/county/wicklow/wicklow-teacher-30-looks-forward-to-christmas-she-feared-would-never-come-after-life-saving-surgery/a/166371736.html",
-    "source": "Irish Independent",
-    "date_iso": "2026-12-24T05:30+00:00",
-    "date_label": "24 Dec",
-    "kicker": "Community",
+    "candidate_id": "c3",
+    "title": "Failed River Lodge Asylum Site Costs Reach Over €5 Million",
+    "url": "https://www.eastcoast.fm/news/wicklow-news/cost-of-failed-river-lodge-asylum-site-put-in-excess-of-e5-million/",
+    "source": "East Coast FM",
+    "date_iso": "2026-12-23T08:23+00:00",
+    "date_label": "23 Dec",
+    "kicker": "Environment",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Scenic view over the Wicklow Mountains",
-      "illustration": "glendalough"
+      "alt": "Wicklow landscape",
+      "illustration": "rural"
     },
     "ai": true
   },
   "rows": [
     {
       "candidate_id": "c4",
-      "title": "Wicklow Shoppers Show Generous Support for Tesco Christmas Collection",
+      "title": "Wicklow Shoppers Donate Thousands In Tesco Christmas Collection",
       "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-shoppers-show-generous-support-for-tesco-christmas-collection/",
       "source": "East Coast FM",
       "date_iso": "2026-12-22T18:46+00:00",
       "date_label": "22 Dec",
       "kicker": "Community",
-      "summary": "Customers at Tesco stores across County Wicklow donated almost €17,000 worth of food during the annual Christmas collection. The donations will support family resource centres in Arklow, Bray, Greystones and Wicklow.",
+      "summary": "Shoppers across County Wicklow donated almost €17,000 worth of food to local community organisations during the Tesco Christmas Food Collection.",
       "image": {
-        "query": "Greystones harbour Wicklow",
-        "alt": "Harbour view at Greystones",
-        "illustration": "xmas",
-        "photo": "commons-3912480.jpg",
-        "credit": "William Murphy from Dublin, Ireland",
+        "query": "Greystones town",
+        "alt": "County Wicklow town street",
+        "illustration": "rural",
+        "photo": "commons-114302689.jpg",
+        "credit": "William Murphy",
         "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray,_County_Wicklow,_Ireland_(1424621143).jpg"
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greystones_Railway_Station.jpg"
       },
       "ai": true
     },
     {
-      "candidate_id": "c6",
-      "title": "Swimmers Urged To Observe Water Safety At County Wicklow Festive Dips",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-festive-swimmers-urged-to-put-safety-first-in-christmas-dips-this-year/",
+      "candidate_id": "c8",
+      "title": "Millions In Funding Announced For Wicklow Active Travel And Greenways",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/e9-million-funding-for-active-travel-and-greenways-in-co-wicklow/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-22T07:54+00:00",
-      "date_label": "22 Dec",
-      "kicker": "Community",
-      "summary": "Safety agencies have warned participants about the dangers of cold water shock ahead of festive sea swims across County Wicklow. Swims are scheduled at Greystones, Arklow, Wicklow Harbour and Bray across the holiday period.",
+      "date_iso": "2026-12-21T19:00+00:00",
+      "date_label": "21 Dec",
+      "kicker": "Transport",
+      "summary": "County Wicklow has secured more than €9 million in transport funding, including money for greenways, active travel, and new pedestrian crossings.",
       "image": {
-        "query": "Bray seafront Wicklow",
-        "alt": "The seafront and promenade at Bray",
-        "illustration": "cliff",
-        "photo": "commons-3912477.jpg",
-        "credit": "William Murphy from Dublin, Ireland",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Bray,_County_Wicklow,_Ireland_(1424638165).jpg"
+        "query": "Wicklow Greenway",
+        "alt": "Walking trail in Wicklow",
+        "illustration": "rural",
+        "photo": "commons-149799341.jpg",
+        "credit": "Ridiculopathy",
+        "license": "CC0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Slieveroe_hill_summit,_County_Kildare_from_the_Glen_Ding_Greenway,_Co_Wicklow.jpg"
       },
       "ai": true
     }
   ],
   "feature": {
     "candidate_id": "c5",
-    "title": "Roundwood Man Jailed For Eleven Years Over Historical Sexual Assaults",
+    "title": "Wicklow Man Jailed For Abuse Of Sisters And Babysitter",
     "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-man-jailed-over-abuse-of-sisters-and-babysitter/",
     "source": "East Coast FM",
     "date_iso": "2026-12-22T18:39+00:00",
     "date_label": "22 Dec",
-    "kicker": "West Wicklow",
-    "summary": "Anthony Pluck of Roundwood has been sentenced to 11 years in prison after being convicted of multiple sexual offences against four victims spanning more than two decades. The abuse included incidents against a babysitter at a property in Manor Kilbride between 1992 and 1993.",
+    "kicker": "Courts",
+    "summary": "Anthony Pluck from Roundwood was sentenced to 11 years in prison for sexual and indecent assaults against multiple victims over a period spanning more than two decades, including offences at a house in Manor Kilbride.",
     "image": {
-      "query": "Manor Kilbride Wicklow",
-      "alt": "Landscape around Manor Kilbride in West Wicklow",
-      "illustration": "rural"
+      "query": "Roundwood Wicklow village",
+      "alt": "Roundwood village in County Wicklow",
+      "illustration": "rural",
+      "photo": "commons-126052160.jpg",
+      "credit": "P L Chadwick",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Byrne_%5E_Woods_(1),_Main_Street,_Roundwood,_Co._Wicklow_-_geograph.org.uk_-_4060954.jpg"
     },
     "ai": true
   },
   "pair": [
     {
-      "candidate_id": "c8",
-      "title": "Wicklow TD Suspends WhatsApp Account After Scammers Target Constituents",
-      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-td-reveals-scammers-used-his-whatsapp-to-seek-money/",
+      "candidate_id": "c6",
+      "title": "Festive Swimmers Urged To Put Safety First During Christmas Dips",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-festive-swimmers-urged-to-put-safety-first-in-christmas-dips-this-year/",
       "source": "East Coast FM",
-      "date_iso": "2026-12-21T19:11+00:00",
-      "date_label": "21 Dec",
-      "kicker": "Wicklow",
-      "summary": "Wicklow TD John Brady has temporarily deactivated his WhatsApp account after fraudsters gained access to send messages seeking money. The scammers contacted family, staff and constituents requesting €1,680 be transferred to an overseas account.",
+      "date_iso": "2026-12-22T07:54+00:00",
+      "date_label": "22 Dec",
+      "kicker": "Community",
+      "summary": "Water safety organisations and rescue groups are urging people taking part in Christmas and New Year swims across Wicklow to watch out for cold water shock.",
       "image": {
-        "query": "Wicklow town",
-        "alt": "Street view in Wicklow town",
+        "query": "Wicklow Harbour",
+        "alt": "Wicklow Harbour coastline",
         "illustration": "rural",
-        "photo": "commons-14602677.jpg",
-        "credit": "Sarah777",
-        "license": "CC BY-SA 2.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:New_road,_County_Wicklow_-_geograph.org.uk_-_1801694.jpg"
+        "photo": "commons-2979631.jpg",
+        "credit": "en:User:Sarah777",
+        "license": "Public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:IMGWicklowHarbour_4256w.jpg"
       },
       "ai": true
     },
     {
       "candidate_id": "c7",
-      "title": "Small Craft Warning Issued For Entire Irish Coastline",
-      "url": "https://www.met.ie/warnings",
-      "source": "Met Éireann",
-      "date_iso": "2026-12-22T06:42+00:00",
-      "date_label": "22 Dec",
-      "kicker": "Weather",
-      "summary": "Met Éireann has issued a small craft warning covering all coastal areas of Ireland. Southwest winds are forecast to reach force 6 or higher on 24 December.",
+      "title": "Wicklow TD Warns Public After Scammers Target WhatsApp Account",
+      "url": "https://www.eastcoast.fm/news/wicklow-news/wicklow-td-reveals-scammers-used-his-whatsapp-to-seek-money/",
+      "source": "East Coast FM",
+      "date_iso": "2026-12-21T19:11+00:00",
+      "date_label": "21 Dec",
+      "kicker": "Garda",
+      "summary": "Sinn Féin TD John Brady suspended his WhatsApp account after scammers infiltrated it to message his family, staff, and constituents asking for money to be sent to a foreign bank account.",
       "image": {
-        "query": "Wicklow Head",
-        "alt": "Coastal view of Wicklow Head",
-        "illustration": "flood"
+        "query": "Wicklow landscape",
+        "alt": "Countryside in County Wicklow",
+        "illustration": "rural",
+        "photo": "commons-7584351.jpg",
+        "credit": "Ticketautomat",
+        "license": "CC BY-SA 2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eindr%C3%BCcke_aus_dem_Wicklow_Mountains_Nationalpark1.jpg"
       },
       "ai": true
     }
   ],
   "band_story": {
-    "candidate_id": "c1",
+    "candidate_id": "c2",
     "title": "Two men accused of demanding money from Wicklow woman over son’s alleged drug debt have been granted bail",
     "url": "https://www.independent.ie/county/wicklow/two-men-accused-of-demanding-money-from-wicklow-woman-over-sons-alleged-drug-debt-have-been-granted-bail/a/166662530.html",
     "source": "Irish Independent",
