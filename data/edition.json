@@ -8,12 +8,12 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-29",
-    "date_label": "Tuesday, December 29, 2026",
-    "updated": "15:00",
-    "mode": "gemini (gemini-flash-lite-latest)",
+    "date_iso": "2026-12-31",
+    "date_label": "Thursday, December 31, 2026",
+    "updated": "14:30",
+    "mode": "gemini (gemini-flash-latest)",
     "validation": {
-      "checked_at": "2026-12-29T15:00:17+00:00",
+      "checked_at": "2026-12-31T14:30:38+00:00",
       "stories": 3,
       "notes": []
     }
@@ -22,104 +22,98 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 8.2,
-      "condition": "drizzle",
-      "text": "Drizzle",
+      "temp": 3.3,
+      "condition": "cloudy",
+      "text": "Cloudy",
       "is_day": true
     },
     "today": {
-      "high": 9.0,
-      "low": 4.4,
-      "rain_chance": 100,
-      "gust_kmh": 52.6
+      "high": 3.3,
+      "low": 0.6,
+      "rain_chance": 90,
+      "gust_kmh": 56.9
     },
     "next": [
       {
-        "day": "Wed",
-        "high": 4.4,
-        "low": 1.5,
-        "condition": "cloudy"
-      },
-      {
-        "day": "Thu",
-        "high": 3.7,
-        "low": 0.4,
-        "condition": "cloudy"
-      },
-      {
         "day": "Fri",
-        "high": 4.4,
-        "low": -1.5,
-        "condition": "rain"
+        "high": 2.7,
+        "low": -0.4,
+        "condition": "cloudy"
       },
       {
         "day": "Sat",
-        "high": 3.0,
-        "low": -1.5,
+        "high": 3.6,
+        "low": -1.1,
         "condition": "cloudy"
+      },
+      {
+        "day": "Sun",
+        "high": 3.7,
+        "low": 0.5,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Mon",
+        "high": 7.8,
+        "low": -4.0,
+        "condition": "drizzle"
       }
     ]
   },
   "lead": {
-    "candidate_id": "c3",
-    "title": "Small Craft Warning Issued For All Irish Coasts",
-    "url": "https://www.met.ie/warnings",
-    "source": "Met Éireann",
-    "date_iso": "2026-12-27T22:27+00:00",
-    "date_label": "27 Dec",
-    "kicker": "Weather",
-    "summary": "Met Éireann has issued a small craft warning covering all Irish coasts. Westerly winds are expected to reach force 6 or higher at times.",
+    "candidate_id": "c1",
+    "title": "Man Arrested at Greystones Station After Imitation Firearm Seizure",
+    "url": "https://www.irishtimes.com/crime-law/2026/12/31/man-arrested-after-imitation-firearm-seized-in-greystones/",
+    "source": "The Irish Times",
+    "date_iso": "2026-12-31T09:51+00:00",
+    "date_label": "31 Dec",
+    "kicker": "Garda",
+    "summary": "Gardaí arrested a man in his thirties following an incident on a Dart service at Greystones station on Wednesday evening. Officers seized what is believed to be a realistic imitation firearm for analysis, and the man was detained at a County Wicklow station under the Offences Against the State Act.",
     "image": {
-      "query": "Wicklow coastline sea",
-      "alt": "Rough sea along the Irish coast during a wind warning",
-      "illustration": "rural",
-      "photo": "commons-115362621.jpg",
-      "credit": "William Murphy from Dublin, Ireland",
+      "query": "Greystones railway station",
+      "alt": "Greystones railway station in County Wicklow",
+      "illustration": "cliff",
+      "photo": "commons-10112887.jpg",
+      "credit": "sarah777",
       "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Howth_(3013622165).jpg"
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_DART_train_in_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811056.jpg"
     },
     "ai": true
   },
   "lead_second": {
-    "candidate_id": "c1",
-    "title": "Wicklow GP practice serving 7,400 patients gets green light for new surgery",
-    "url": "https://www.independent.ie/county/wicklow/wicklow-gp-practice-serving-7400-patients-gets-green-light-for-new-surgery/a/166621861.html",
+    "candidate_id": "c2",
+    "title": "Giant Roadside Proposal Appears on County Wicklow Landmark",
+    "url": "https://www.independent.ie/county/wicklow/marry-me-julie-how-wicklow-mans-giant-roadside-proposal-on-iconic-landmark-ended/a/166886403.html",
     "source": "Irish Independent",
-    "date_iso": "2026-12-29T06:20+00:00",
-    "date_label": "29 Dec",
-    "kicker": "Wicklow",
+    "date_iso": "2026-12-31T05:30+00:00",
+    "date_label": "31 Dec",
+    "kicker": "Community",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Photo related to: Wicklow GP practice serving 7,400 patients gets green light for new surgery",
-      "illustration": "rural"
+      "alt": "Scenic view of the Wicklow Mountains landscape",
+      "illustration": "xmas"
     },
-    "ai": false
+    "ai": true
   },
-  "rows": [
-    {
-      "candidate_id": "c2",
-      "title": "Trial date set for man accused of murdering Dublin man whose remains were found in Wicklow",
-      "url": "https://www.independent.ie/county/wicklow/trial-date-set-for-man-accused-of-murdering-dublin-man-whose-remains-were-found-in-wicklow/a/166167405.html",
-      "source": "Irish Independent",
-      "date_iso": "2026-12-28T06:20+00:00",
-      "date_label": "28 Dec",
-      "kicker": "Wicklow",
-      "summary": "",
-      "image": {
-        "query": "Wicklow Mountains",
-        "alt": "Photo related to: Trial date set for man accused of murdering Dublin man whose remains were found in Wicklow",
-        "illustration": "rural",
-        "photo": "commons-15814846.jpg",
-        "credit": "Joe King",
-        "license": "CC BY-SA 3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
-      },
-      "ai": false
-    }
-  ],
+  "rows": [],
   "feature": null,
   "pair": [],
-  "band_story": null,
+  "band_story": {
+    "candidate_id": "c3",
+    "title": "Small Craft Warning Issued for All Irish Coastal Waters",
+    "url": "https://www.met.ie/warnings",
+    "source": "Met Éireann",
+    "date_iso": "2026-12-29T13:58+00:00",
+    "date_label": "29 Dec",
+    "kicker": "Weather",
+    "summary": "Met Éireann has issued a small craft warning covering all coasts of Ireland. West to north-westerly winds are forecast to reach force six or higher during the warning period.",
+    "image": {
+      "query": "Wicklow coastline",
+      "alt": "Coastal waters along County Wicklow",
+      "illustration": "flood"
+    },
+    "ai": true
+  },
   "travel_links": [
     {
       "label": "Met Éireann weather warnings",

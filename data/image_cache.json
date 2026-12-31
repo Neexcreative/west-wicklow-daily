@@ -2485,5 +2485,50 @@
   "wicklow rural": {
     "checked": "2026-12-27T13:16:17+00:00",
     "results": []
+  },
+  "greystones railway station": {
+    "checked": "2026-12-31T14:30:36+00:00",
+    "results": [
+      {
+        "pageid": 10112887,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_DART_train_in_Greystones%2C_County_Wicklow_-_geograph.org.uk_-_1811056.jpg/1280px-A_DART_train_in_Greystones%2C_County_Wicklow_-_geograph.org.uk_-_1811056.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_DART_train_in_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811056.jpg",
+        "credit": "sarah777",
+        "license": "CC BY-SA 2.0",
+        "title": "File:A DART train in Greystones, County Wicklow - geograph.org.uk - 1811056.jpg"
+      },
+      {
+        "pageid": 131020998,
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Greystones_Railway_Station%2C_Co._Wicklow_-_geograph.org.uk_-_4671022.jpg/1280px-Greystones_Railway_Station%2C_Co._Wicklow_-_geograph.org.uk_-_4671022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greystones_Railway_Station,_Co._Wicklow_-_geograph.org.uk_-_4671022.jpg",
+        "credit": "James Emmans",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Greystones Railway Station, Co. Wicklow - geograph.org.uk - 4671022.jpg"
+      },
+      {
+        "pageid": 125903278,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/26/Greystones_Railway_Station%2C_Greystones%2C_Co._Wicklow_-_geograph.org.uk_-_4043301.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greystones_Railway_Station,_Greystones,_Co._Wicklow_-_geograph.org.uk_-_4043301.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Greystones Railway Station, Greystones, Co. Wicklow - geograph.org.uk - 4043301.jpg"
+      },
+      {
+        "pageid": 125903446,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Greystones_Railway_Station%2C_Greystones%2C_Co._Wicklow_-_geograph.org.uk_-_4043326.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Greystones_Railway_Station,_Greystones,_Co._Wicklow_-_geograph.org.uk_-_4043326.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Greystones Railway Station, Greystones, Co. Wicklow - geograph.org.uk - 4043326.jpg"
+      },
+      {
+        "pageid": 125908783,
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/79/Electric_DART_train_no._8327_arriving_at_Greystones_Railway_Station%2C_Greystones%2C_Co._Wicklow_-_geograph.org.uk_-_4043376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Electric_DART_train_no._8327_arriving_at_Greystones_Railway_Station,_Greystones,_Co._Wicklow_-_geograph.org.uk_-_4043376.jpg",
+        "credit": "P L Chadwick",
+        "license": "CC BY-SA 2.0",
+        "title": "File:Electric DART train no. 8327 arriving at Greystones Railway Station, Greystones, Co. Wicklow - geograph.org.uk - 4043376.jpg"
+      }
+    ]
   }
 }
