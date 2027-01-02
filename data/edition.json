@@ -8,13 +8,13 @@
     "allow_remote_images": false
   },
   "edition": {
-    "date_iso": "2026-12-31",
-    "date_label": "Thursday, December 31, 2026",
-    "updated": "14:30",
-    "mode": "gemini (gemini-flash-latest)",
+    "date_iso": "2027-01-02",
+    "date_label": "Saturday, January 2, 2027",
+    "updated": "13:41",
+    "mode": "gemini (gemini-flash-lite-latest)",
     "validation": {
-      "checked_at": "2026-12-31T14:30:38+00:00",
-      "stories": 3,
+      "checked_at": "2027-01-02T13:41:41+00:00",
+      "stories": 4,
       "notes": []
     }
   },
@@ -22,98 +22,120 @@
     "place": "Blessington",
     "source": "Open-Meteo (non-commercial free tier)",
     "now": {
-      "temp": 3.3,
-      "condition": "cloudy",
-      "text": "Cloudy",
+      "temp": 3.2,
+      "condition": "partly_cloudy",
+      "text": "Partly cloudy",
       "is_day": true
     },
     "today": {
       "high": 3.3,
-      "low": 0.6,
-      "rain_chance": 90,
-      "gust_kmh": 56.9
+      "low": -0.9,
+      "rain_chance": 33,
+      "gust_kmh": 29.5
     },
     "next": [
       {
-        "day": "Fri",
-        "high": 2.7,
-        "low": -0.4,
-        "condition": "cloudy"
-      },
-      {
-        "day": "Sat",
-        "high": 3.6,
-        "low": -1.1,
-        "condition": "cloudy"
-      },
-      {
         "day": "Sun",
-        "high": 3.7,
-        "low": 0.5,
-        "condition": "drizzle"
+        "high": 2.0,
+        "low": -1.9,
+        "condition": "cloudy"
       },
       {
         "day": "Mon",
-        "high": 7.8,
-        "low": -4.0,
+        "high": 7.0,
+        "low": -3.5,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Tue",
+        "high": 6.6,
+        "low": 4.4,
+        "condition": "drizzle"
+      },
+      {
+        "day": "Wed",
+        "high": 6.2,
+        "low": 4.2,
         "condition": "drizzle"
       }
     ]
   },
   "lead": {
     "candidate_id": "c1",
-    "title": "Man Arrested at Greystones Station After Imitation Firearm Seizure",
-    "url": "https://www.irishtimes.com/crime-law/2026/12/31/man-arrested-after-imitation-firearm-seized-in-greystones/",
-    "source": "The Irish Times",
-    "date_iso": "2026-12-31T09:51+00:00",
-    "date_label": "31 Dec",
-    "kicker": "Garda",
-    "summary": "Gardaí arrested a man in his thirties following an incident on a Dart service at Greystones station on Wednesday evening. Officers seized what is believed to be a realistic imitation firearm for analysis, and the man was detained at a County Wicklow station under the Offences Against the State Act.",
+    "title": "Wicklow marathon legend Mary Nolan Hickey urges people to make time for exercise and each other",
+    "url": "https://www.independent.ie/county/wicklow/wicklow-marathon-legend-mary-nolan-hickey-urges-people-to-make-time-for-exercise-and-each-other/a/166895505.html",
+    "source": "Irish Independent",
+    "date_iso": "2027-01-02T06:20+00:00",
+    "date_label": "2 Jan",
+    "kicker": "Top story",
+    "summary": "",
     "image": {
-      "query": "Greystones railway station",
-      "alt": "Greystones railway station in County Wicklow",
-      "illustration": "cliff",
-      "photo": "commons-10112887.jpg",
-      "credit": "sarah777",
-      "license": "CC BY-SA 2.0",
-      "source_url": "https://commons.wikimedia.org/wiki/File:A_DART_train_in_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811056.jpg"
+      "query": "Wicklow Mountains",
+      "alt": "Photo related to: Wicklow marathon legend Mary Nolan Hickey urges people to make time for exercise and each other",
+      "illustration": "rural",
+      "photo": "commons-15814846.jpg",
+      "credit": "Joe King",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glendasan_River,_Wicklow_Mountains.jpg"
     },
-    "ai": true
+    "ai": false
   },
   "lead_second": {
     "candidate_id": "c2",
-    "title": "Giant Roadside Proposal Appears on County Wicklow Landmark",
-    "url": "https://www.independent.ie/county/wicklow/marry-me-julie-how-wicklow-mans-giant-roadside-proposal-on-iconic-landmark-ended/a/166886403.html",
+    "title": "How a Wicklow woman built her dream baking school using tech redundancy",
+    "url": "https://www.independent.ie/county/wicklow/how-a-wicklow-woman-built-her-dream-baking-school-using-tech-redundancy/a/165487469.html",
     "source": "Irish Independent",
-    "date_iso": "2026-12-31T05:30+00:00",
-    "date_label": "31 Dec",
-    "kicker": "Community",
+    "date_iso": "2027-01-02T05:30+00:00",
+    "date_label": "2 Jan",
+    "kicker": "Wicklow",
     "image": {
       "query": "Wicklow Mountains",
-      "alt": "Scenic view of the Wicklow Mountains landscape",
-      "illustration": "xmas"
+      "alt": "Photo related to: How a Wicklow woman built her dream baking school using tech redundancy",
+      "illustration": "rural"
     },
-    "ai": true
+    "ai": false
   },
-  "rows": [],
+  "rows": [
+    {
+      "candidate_id": "c3",
+      "title": "Small Craft Warning Issued For All Irish Coasts",
+      "url": "https://www.met.ie/warnings",
+      "source": "Met Éireann",
+      "date_iso": "2027-01-01T23:36+00:00",
+      "date_label": "1 Jan",
+      "kicker": "Weather",
+      "summary": "Met Éireann has issued a small craft warning covering all coasts of Ireland. Northerly winds are expected to back westerly and reach force six or higher at times.",
+      "image": {
+        "query": "Irish coastline",
+        "alt": "A rugged coastline in Ireland",
+        "illustration": "rural"
+      },
+      "ai": true
+    },
+    {
+      "candidate_id": "c4",
+      "title": "Man arrested after imitation firearm seized in Greystones",
+      "url": "https://www.irishtimes.com/crime-law/2026/12/31/man-arrested-after-imitation-firearm-seized-in-greystones/",
+      "source": "The Irish Times",
+      "date_iso": "2026-12-31T09:51+00:00",
+      "date_label": "31 Dec",
+      "kicker": "Wicklow",
+      "summary": "",
+      "image": {
+        "query": "Greystones",
+        "alt": "Photo related to: Man arrested after imitation firearm seized in Greystones",
+        "illustration": "rural",
+        "photo": "commons-101592510.jpg",
+        "credit": "Sarah777",
+        "license": "CC BY-SA 2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Church_Road,_Greystones,_County_Wicklow_-_geograph.org.uk_-_1811087.jpg"
+      },
+      "ai": false
+    }
+  ],
   "feature": null,
   "pair": [],
-  "band_story": {
-    "candidate_id": "c3",
-    "title": "Small Craft Warning Issued for All Irish Coastal Waters",
-    "url": "https://www.met.ie/warnings",
-    "source": "Met Éireann",
-    "date_iso": "2026-12-29T13:58+00:00",
-    "date_label": "29 Dec",
-    "kicker": "Weather",
-    "summary": "Met Éireann has issued a small craft warning covering all coasts of Ireland. West to north-westerly winds are forecast to reach force six or higher during the warning period.",
-    "image": {
-      "query": "Wicklow coastline",
-      "alt": "Coastal waters along County Wicklow",
-      "illustration": "flood"
-    },
-    "ai": true
-  },
+  "band_story": null,
   "travel_links": [
     {
       "label": "Met Éireann weather warnings",
